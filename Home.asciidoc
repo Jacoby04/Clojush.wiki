@@ -1,1 +1,10 @@
-= Clojush wikipage
+Clojush is a Clojure-based implementation of *Push/PushGP* which mainly derives from Push3. This wiki is in constructing and it's planned to be built as a series of documentations for Clojush.
+
+== Quickstart
+* Brief introduction to Push
+* Download and use Clojush
+* Write your first example
+
+== Protals
+
+_in construting_
