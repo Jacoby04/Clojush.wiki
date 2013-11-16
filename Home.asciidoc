@@ -1,10 +1,22 @@
 Clojush is a Clojure-based implementation of *Push/PushGP* which mainly derives from Push3. This wiki is in constructing and it's planned to be built as a series of documentations for Clojush.
 
 == Quickstart
+
+For new members of the *Computational Intelligence Laboratory*, the _quickstart_ docs provide an easy introduction to lay your hands on Clojush.
+
 * link:https://github.com/lspector/Clojush/wiki/Brief-introduction-to-Push[Brief introduction to Push]
 * link:https://github.com/lspector/Clojush/wiki/Preparation[Download and use Clojush]
 * link:https://github.com/lspector/Clojush/wiki/First-example[Write your first example]
+* Run Clojush programs on the fly
 
-== Protals
+== Portals
 
-_in construting_
+NOTE: Still in heavy construction.
+
+The portals are organized similarly to the portals of openSUSE wiki. Each portal brings a topic and acts as an entry point of this topic. Each portal provides an overview over the topic, guide the readers to further resources (which might be another portal, an individual wiki page or an academic paper) and the newest developments of the topic. These portals are designed to lead a reader who has commanded the basic usage of Clojush to the fields of research.
+
+Currently, portals are divided into two categories. One is _Clojush Portals_, which contains the portals that illustrate topics of Push and Clojush. Another category is _Research Portals_. As the name implies, these portals are about the topics being researched in the lab.
+
+=== Clojush Portals
+
+=== Research Portals
