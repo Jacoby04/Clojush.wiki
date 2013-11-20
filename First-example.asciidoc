@@ -25,45 +25,45 @@ Normally, `clojush.pushgp.pushgp`, `clojush.pushstate`, `clojush.interpreter` an
 
 This is an example code of a namespace segment:
 
-----
+```clojure
 (ns clojush.examples.test
   (:use [clojush.pushgp.pushgp]
         [clojush.pushstate]
         [clojush.interpreter]
         [clojush.random]))
-----
+```
 
 ==== define-registered
 
 `define-registered` is a macro which appears in `clojush.pushstate` in the 44th line. 
 
 .define-registered code
-----
+```clojure
 (defmacro define-registered
   [instruction definition]
   `(do (register-instruction '~instruction)
        (swap! instruction-table assoc '~instruction ~definition)))
-----
+```
 
 It would _register-instruction_ the instruction and then associate the instruction and 
 definition in the instruction table. 
 
 .register-instruction code
-----
+```clojure
 (defn register-instruction
   "Add the provided name to the global list of registered instructions."
   [name]
   (swap! registered-instructions conj name))
-----
+```
 
 register-instruction would conjoint the name of the instruction onto the `registered-instructions`. 
 
 Both `registered-instructions` and `instruction-table` are atoms: 
 
-----
+```clojure
 (def registered-instructions (atom #{})) ;;pushstate.clj:35
 (def instruction-table (atom (hash-map))) ;;pushstate.clj:42
-----
+```
 
 A most regular instruction to register here is `in`, which uses `stack-ref` to ref the stack `:auxiliary` and 
 then push it into the `:integer` stack (or other stack according to the question to solve). The `in` instruction is used 
@@ -72,7 +72,7 @@ to re-push the input whenever its needed.
 `stack-ref` appears at line 71 in `clojush.pushstate`. 
 
 .stack-ref code
-----
+```clojure
 (defn stack-ref
   "Returns the indicated item of the type stack in state. Returns :no-stack-item if called
    on an empty stack. This is a utility, not for use as an instruction in Push programs.
@@ -82,20 +82,20 @@ to re-push the input whenever its needed.
     (if (empty? stack)
       :no-stack-item
       (nth stack position))))
-----
+```
 
 Obviously, it would ref the _position_ in the _type_ stack in _state_ by using `nth`. 
 
 `push-item` is at line 56 in `clojush.pushstate`. 
 
 .push-item code
-----
+```clojure
 (defn push-item
   "Returns a copy of the state with the value pushed on the named stack. This is a utility,
    not for use in Push programs."
   [value type state]
   (assoc state type (cons value (type state))))
-----
+```
 
 It would return a copy of _state_ in which _value_ has been pushed on the _type_ stack. 
 
@@ -124,19 +124,19 @@ NOTE: `for` in *Clojure* is not _for loop_. It is a _List comprehension_.
 For each input tests, local bindings with `let` would be used. Usually, `state` would be defined to be the state after running the program while a `top-$stack` is also defined to represent the top-item of the stack in which we want to find the result.
 
 .An example of a state binding
-----
+```clojure
 (run-push program
 	(push-item input :auxiliary
 		(push-item input :integer
 			(make-push-state))))
-----
+```
 
 `make-push-state` is defined in `pushstate.clj` which creates a new state. 
 The nested `push-items` would push the input to both the `:integer` stack and the `:auxiliary` stack. 
 Finally `run-push` would run the `program` in such a state.
 
 .run-push code
-----
+```clojure
 (defn run-push 
   "The top level of the push interpreter; calls eval-push between appropriate code/exec 
    pushing/popping. The resulting push state will map :termination to :normal if termination was 
@@ -159,18 +159,18 @@ Finally `run-push` would run the `program` in such a state.
           (if @global-top-level-pop-code
             (pop-item :code s)
             s))))))
-----
+```
 
 The binding of `top-$stack` is much simpler. The following is an example of `top-bool`: 
 
-----
+```clojure
 (top-item :boolean state)
-----
+```
 
 `top-item`, which is defined in the 62th line of `pushstate.clj`, returns the top top-item of one stack. 
 
 .top-item code
-----
+```clojure
 (defn top-item
   "Returns the top item of the type stack in state. Returns :no-stack-item if called on
    an empty stack. This is a utility, not for use as an instruction in Push programs."
@@ -179,7 +179,7 @@ The binding of `top-$stack` is much simpler. The following is an example of `top
     (if (empty? stack)
       :no-stack-item
       (first stack))))
-----
+```
 
 After all these, you need to write something to give the program an error value. 
 It would be based on the `top-$stack` you get with a standard solution calculated by your functions. 
@@ -194,7 +194,7 @@ in the generation of Push programs.
 Two functions are defined in the end of `pushtate.clj` for the ease of writing this part. 
 
 .registered-for-type code
-----
+```clojure
 (defn registered-for-type
   "Returns a list of all registered instructions with the given type name as a prefix."
   [type & {:keys [include-randoms] :or {include-randoms true}}]
@@ -202,7 +202,7 @@ Two functions are defined in the end of `pushtate.clj` for the ease of writing t
     (if include-randoms
       for-type
       (filter #(not (.endsWith (name %) "_rand")) for-type))))
-----
+```
 
 `registered-for-type` is a function which would return a list of all registered instructions for a specific type. 
 For example, `(registered-for-type :integer)` would return a list of instructions for integer which contains 
@@ -210,12 +210,12 @@ those instructions for randoms.
 If you want to exclude the random instructions, use `(registered-for-type :integer :include-randoms false)`. 
 
 .registered-nonrandom
-----
+```clojure
 (defn registered-nonrandom
   "Returns a list of all registered instructions aside from random instructions."
   []
   (filter #(not (.endsWith (name %) "_rand")) @registered-instructions))
-----
+```
 
 `registered-nonrandom` would return all the registered instructions which are not dealing with randoms.
 
@@ -227,12 +227,12 @@ These functions are from the link:https://github.com/kephale/clj-random/blob/mas
 Finally, use `concat` to concat all the instructions together and make them the `atom-generators`.
 
 .atom-generators example
-----
+```clojure
 (def atom-gen
       (concat (registered-nonrandom)
 	      (list (fn [] (lrand-int 100))
 		    'in)))
-----
+```
 
 ===== Other arguments
 
