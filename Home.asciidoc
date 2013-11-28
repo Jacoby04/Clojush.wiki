@@ -20,9 +20,9 @@ Currently, portals are divided into two categories. One is _Clojush Portals_, wh
 === Clojush Portals
 
 * link:https://github.com/lspector/Clojush/wiki/Portal:-Clojush-and-GP[Portal: Clojush and GP]
-* Portal: Stacks
-* Portal: Instructions
-* Portal: Arguments
+* link:https://github.com/lspector/Clojush/wiki/Portal:-Stack[Portal: Stacks]
+* link:https://github.com/lspector/Clojush/wiki/Portal:-Instructions[Portal: Instructions]
+* link:https://github.com/lspector/Clojush/wiki/Portal:-Arguments[Portal: Arguments]
 
 === Research Portals
 
