@@ -19,7 +19,7 @@ Currently, portals are divided into two categories. One is _Clojush Portals_, wh
 
 === Clojush Portals
 
-* link:https://github.com/lspector/Clojush/wiki/Portal:-Push[Portal: Push]
+* link:https://github.com/lspector/Clojush/wiki/Portal:-Clojush-and-GP[Portal: Clojush and GP]
 * Portal: Stacks
 * Portal: Instructions
 * Portal: Arguments
