@@ -2,7 +2,7 @@ Because Clojure is dynamic typed, instructions of integers and floats are define
 
 Most of them are defined by making a _higher level function_ which returns a function. And then `define-registered` is used to register them for both integers and floats.
 
-A few other instructions are defined separately for floats because they could only work on floats.
+A few other instructions are defined separately.
 
 == Instructions shared by integers and floats
 === An example of the definition
