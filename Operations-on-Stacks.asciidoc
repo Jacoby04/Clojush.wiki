@@ -58,3 +58,26 @@ NOTE: `stack-ref` would only return the indicated item without changing the stac
 ```
 NOTE: `pop-item` would only return a new state in which the item is popped in its stack. It would not return the item.
 
+== Special
+
+=== `end-environment`
+This function is defined in *line 87* of `pushstate.clj`.
+
+```clojure
+(defn end-environment
+  "Ends the current environment by popping the :environment stack and replacing
+   all stacks with those on the environment stack. Then, everything on the old
+   :return stack is pushed onto the :exec stack."
+  [state]
+  (let [new-env (top-item :environment state)
+        new-exec (concat (:exec state)
+                         (:exec new-env))]
+    (loop [old-return (:return state)
+           new-state (assoc new-env
+                            :exec new-exec
+                            :auxiliary (:auxiliary state))]
+      (if (empty? old-return)
+        new-state
+        (recur (rest old-return)
+               (push-item (first old-return) :exec new-state))))))
+```
