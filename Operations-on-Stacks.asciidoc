@@ -1,1 +1,29 @@
-new page
+== -> stack
+The function which is used to push something into a stack is `push-item`. It is defined in *line 56* of `pushstate.clj`.
+
+```clojure
+(defn push-item
+  "Returns a copy of the state with the value pushed on the named stack. This is a utility,
+   not for use in Push programs."
+  [value type state]
+  (assoc state type (cons value (type state))))
+```
+
+== stack ->
+Three functions are defined to get something from the stack. `top-item` returns the top item of a stack while `stack-ref` returns the item of a specific index in the stack. `pop-item` would pop the item and return a new stack without the top item.
+
+NOTE: The `pop-item` is different from the pop in most languages, it doesn't return the item but rather a new stack.
+
+=== top-item
+`top-item` is defined in *line 62* of `pushstate.clj`.
+
+```clojure
+(defn top-item
+  "Returns the top item of the type stack in state. Returns :no-stack-item if called on
+   an empty stack. This is a utility, not for use as an instruction in Push programs."
+  [type state]
+  (let [stack (type state)]
+    (if (empty? stack)
+      :no-stack-item
+      (first stack))))
+```
