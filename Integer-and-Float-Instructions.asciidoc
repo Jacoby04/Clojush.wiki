@@ -34,3 +34,16 @@ Following the `adder` definition, these 2 instructions are define-registered.
 === List of all shared instructions
 All of them are defined in `instructions/numbers.clj`.
 
+[options="header"]
+|====
+|higher level function |usage |integer |float
+|adder |add two numbers |`integer_add` |`float_add`
+|subtracter |subtract two numbers |`integer_sub` |`float_sub`
+|multiplier |multiply two numbers |`integer_mult` |`float_mult`
+|divider |divide two numbers |`integer_div` |`float_div`
+|modder |return the modulus of two number |`integer_mod` |`float_mod`
+|lessthaner |test <? and push to `:boolean` stack |`integer_lt` |`float_lt`
+|greaterthaner |test >? and push to `:boolean` stack |`integer_gt` |`float_gt`
+|minner |return the minimum of the top 2 |`integer_min` |`float_min`
+|maxer |return the maximum of the top 2 |`integer_max` |`float_max`
+|====
