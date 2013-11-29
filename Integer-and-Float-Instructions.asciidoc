@@ -47,3 +47,15 @@ All of them are defined in `instructions/numbers.clj`.
 |minner |return the minimum of the top 2 |`integer_min` |`float_min`
 |maxer |return the maximum of the top 2 |`integer_max` |`float_max`
 |====
+
+NOTE: divider and modder would do nothing if the denominator is 0.
+
+== Separately defined instructions
+=== Integer instructions
+
+[options="header"]
+|====
+|instruction |usage |input stack |output stack
+|`integer_fromboolean` |true to 1, false to 0, do nothing if noop |`:boolean` |`:integer`
+|`integer_fromfloat` |convert float to integer, do nothing if noop |`:float` |`:integer`
+|====
