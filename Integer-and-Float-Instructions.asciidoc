@@ -1,1 +1,32 @@
-new page
+Because Clojure is dynamic typed, instructions of integers and floats are defined together. Both of them are defined in `instructions/numbers.clj`. 
+
+Most of them are defined by making a _higher level function_ which returns a function. And then `define-registered` is used to register them for both integers and floats.
+
+A few other instructions are defined separately for floats because they could only work on floats.
+
+== Instructions shared by integers and floats
+=== An example of the definition
+The instructions `integer_add` and `float_add` share a higher level function `adder` in their definition. `adder` is defined in *line 8* of `instructions/number.clj`. 
+
+```clojure
+(defn adder
+  "Returns a function that pushes the sum of the top two items."
+  [type]
+  (fn [state]
+    (if (not (empty? (rest (type state))))
+      (let [first (stack-ref type 0 state)
+            second (stack-ref type 1 state)]
+        (->> (pop-item type state)
+             (pop-item type)
+             (push-item (keep-number-reasonable (+' first second)) type)))
+      state)))
+```
+
+It takes a type, which is an atom for a stack, and returns a function which is the adding instruction for the type.
+
+Following the `adder` definition, these 2 instructions are define-registered.
+
+```clojure
+(define-registered integer_add (adder :integer))
+(define-registered float_add (adder :float))
+```
