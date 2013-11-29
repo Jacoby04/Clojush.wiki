@@ -30,3 +30,7 @@ Following the `adder` definition, these 2 instructions are define-registered.
 (define-registered integer_add (adder :integer))
 (define-registered float_add (adder :float))
 ```
+
+=== List of all shared instructions
+All of them are defined in `instructions/numbers.clj`.
+
