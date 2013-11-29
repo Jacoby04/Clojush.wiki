@@ -14,7 +14,7 @@ Three functions are defined to get something from the stack. `top-item` returns 
 
 NOTE: The `pop-item` is different from the pop in most languages, it doesn't return the item but rather a new stack.
 
-=== top-item
+=== `top-item`
 `top-item` is defined in *line 62* of `pushstate.clj`.
 
 ```clojure
@@ -27,3 +27,34 @@ NOTE: The `pop-item` is different from the pop in most languages, it doesn't ret
       :no-stack-item
       (first stack))))
 ```
+
+NOTE: `top-item` would only return the top item without changing the stack.
+
+=== `stack-ref`
+`stack-ref` is defined in *line 71* of `pushstate.clj`.
+
+```clojure
+(defn stack-ref
+  "Returns the indicated item of the type stack in state. Returns :no-stack-item if called
+   on an empty stack. This is a utility, not for use as an instruction in Push programs.
+   NOT SAFE for invalid positions."
+  [type position state]
+  (let [stack (type state)]
+    (if (empty? stack)
+      :no-stack-item
+      (nth stack position))))
+```
+NOTE: `stack-ref` would only return the indicated item without changing the stack.
+
+=== `pop-item`
+`pop-item` is defined in *line 81* of `pushstate.clj`.
+
+```clojure
+(defn pop-item
+  "Returns a copy of the state with the specified stack popped. This is a utility,
+   not for use as an instruction in Push programs."
+  [type state]
+  (assoc state type (rest (type state))))
+```
+NOTE: `pop-item` would only return a new state in which the item is popped in its stack. It would not return the item.
+
