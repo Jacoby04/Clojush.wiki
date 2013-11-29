@@ -35,4 +35,4 @@ The stacks are defined in `global.clj`.
                         :tag :auxiliary :return :environment)) ;; Stack types
 ```
 
-Besides this definition, various functions which operates the stacks are defined in Clojush. Detailed information is in Operation on Stacks.
+Besides this definition, various functions which operates the stacks are defined in Clojush. Detailed information is in link:https://github.com/lspector/Clojush/wiki/Operations-on-Stacks[Operations on Stacks].
