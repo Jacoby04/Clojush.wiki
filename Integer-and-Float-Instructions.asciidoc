@@ -56,6 +56,18 @@ NOTE: divider and modder would do nothing if the denominator is 0.
 [options="header"]
 |====
 |instruction |usage |input stack |output stack
-|`integer_fromboolean` |true to 1, false to 0, do nothing if noop |`:boolean` |`:integer`
-|`integer_fromfloat` |convert float to integer, do nothing if noop |`:float` |`:integer`
+|`integer_fromboolean` |true to 1, false to 0 |`:boolean` |`:integer`
+|`integer_fromfloat` |convert float to integer |`:float` |`:integer`
+|====
+
+=== Float instructions
+
+[options="header"]
+|====
+|instruction |usage |input stack |output stack
+|`float_fromboolean` |true to 1.0, false to 0.0 |`:boolean` |`:float`
+|`float_frominteger` |convert integer to float |`:integer` |`:float`
+|`float_sin` |sine function |`:float` |`:float`
+|`float_cos` |cosine function |`:float` |`:float`
+|`float_tan` |tangent function |`:float` |`:float`
 |====
