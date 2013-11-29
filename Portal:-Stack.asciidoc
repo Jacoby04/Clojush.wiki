@@ -18,10 +18,11 @@ The stack system in Clojush is more complex than the one in `postscript`. A Push
 
 For example `integer_lt` compares 2 integers and decide whether the first one is lesser than the second one or not. This instruction takes 2 integers as inputs and outputs a boolean value. Thus when it is executed, Clojush would gets the inputs from the `:integer` stack and pushes the result into the `:boolean` stack.
 
-==== no_op
-If there isn't enough items in the inputing stack, it would be regarded as a `no_op`, which stands for "no options". And nothing would be done.
+==== noop
+If there isn't enough items in the inputing stack, it would be regarded as a `noop`, which stands for "no options". And nothing would be done.
 
 ==== Type safety
 With this stack system, it would be very easy for automatic-generated evolving programs to deal with types. And the type safety is also guaranteed easily.
 
 == Stacks in Clojush
+In Clojush, 11 stacks are defined. They are: `:exec`, `:integer`, `:float`, `:code`, `:boolean`, `:string`, `:zip`, `:tag`, `:auxiliary`, `:return` and `:environment`. 
