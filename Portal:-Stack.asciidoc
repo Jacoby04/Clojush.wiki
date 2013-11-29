@@ -36,3 +36,25 @@ The stacks are defined in `global.clj`.
 ```
 
 Besides this definition, various functions which operates the stacks are defined in Clojush. Detailed information is in link:https://github.com/lspector/Clojush/wiki/Operations-on-Stacks[Operations on Stacks].
+
+=== `:integer`
+
+=== `:float`
+
+=== `:boolean`
+
+=== `:string`
+
+=== `:code`
+
+=== `:exec`
+
+=== `:zip`
+
+=== `:tag`
+
+=== `:auxiliary`
+
+=== `:return`
+
+=== `:environment`
