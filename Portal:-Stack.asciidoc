@@ -1,6 +1,6 @@
-A total of 11 stacks is used in Clojush to run the Push programs. Most of them are used to store different types of data. This portal brings information about stack-based languages and stacks in Clojush.
+A total of 11 stacks is used in Clojush to run the Push programs. And stack is one of the core idea of Push/Clojush. This portal brings information about stack-based languages and stacks in Clojush. The first section is an introduction to the general introduction to the ideas while the second part links to some detailed resources.
 
-== General ideas
+== Introduction to General ideas
 === Stack-based programming
 
 Stack is a data structure. The feature of a stack could be described with the word *LIFO* (Last In First Out). Generally, 2 operations are widely used on stacks. `push` would add an item on the top of a stack while `pop` would get the top item out from a stack. So the item which is pushed into the stack last would be on the top and it would be the first item when we are popping the stack.
@@ -26,3 +26,13 @@ With this stack system, it would be very easy for automatic-generated evolving p
 
 == Stacks in Clojush
 In Clojush, 11 stacks are defined. They are: `:exec`, `:integer`, `:float`, `:code`, `:boolean`, `:string`, `:zip`, `:tag`, `:auxiliary`, `:return` and `:environment`. 
+
+The stacks are defined in `global.clj`.
+
+```clojure
+;; push-types is the list of stacks used by the Push interpreter
+(def push-types '(:exec :integer :float :code :boolean :string :zip
+                        :tag :auxiliary :return :environment)) ;; Stack types
+```
+
+Besides this definition, various functions which operates the stacks are defined in Clojush. Detailed information is in Operation on Stacks.
