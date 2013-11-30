@@ -1,1 +1,11 @@
-new page
+[options="header"]
+|====
+|Instruction |Usage |input |output
+|`string_concat` |concatenate two strings into one string |`:string` |`:string`
+|`string_take` |link:http://clojuredocs.org/clojure_core/clojure.core/take[take] the first n chars in a string |`:string` and `:integer` |`string`
+|`string_length` |get the length of a string |`:string` |`:integer`
+|`string_atoi` |convert string to integer with link:http://clojuredocs.org/clojure_core/clojure.core/try[try]-link:http://clojuredocs.org/clojure_core/clojure.core/catch[catch] |`:string` |`:integer`
+|`string_reverse` |reverse the string |`:string` |`:string`
+|`string_parse_to_chars` |parse string to a set of strings which have only one char |`:string` |`:string`
+|`string_contained` |check whether the second string contained the top string |`:string` |`:boolean`
+|====
