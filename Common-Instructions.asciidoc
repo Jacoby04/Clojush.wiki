@@ -10,4 +10,7 @@ These instructions are registered for all types except auxiliary and tag.
 |flusher |empty a given stack |`$STACK` |`$STACK`
 |eqer |compare the first two items of a stack |`$STACK` |`:boolean`
 |stackdepther |get the depth of a stack |`$STACK` |`:integer`
+|yank |yank one item to the top of a stack, index from `:integer` |`:integer`, `$STACK` |`$STACK`
+|yankduper |similar to yank, but it copies to the top |`:integer`, `$STACK` |`$STACK`
+|shover |shoves an item deep in the stack, targeted index from `:integer` |`:integer`, `$STACK` |`$STACK`
 |====
