@@ -1,1 +1,13 @@
-new page
+These instructions are registered for all types except auxiliary and tag.
+
+[options="header"]
+|====
+|name |use |input |output
+|popper |pop the first item of the appropriate stack |`$STACK` |`$STACK`
+|duper |duplicate the first item of the appropriate stack |`$STACK` |`$STACK`
+|swapper |swap the first two items of the appropriate stack |`$STACK` |`$STACK`
+|rotter |rotate the first 3 items of the appropriate stack (1-2-3 to 3-1-2) |`$STACK` |`$STACK`
+|flusher |empty a given stack |`$STACK` |`$STACK`
+|eqer |compare the first two items of a stack |`$STACK` |`:boolean`
+|stackdepther |get the depth of a stack |`$STACK` |`:integer`
+|====
