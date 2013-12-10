@@ -100,7 +100,7 @@ report-simplifications 100 ;; The number of simplification steps that will happe
 ```
 
 == Arguments related to printing JSON or CSV logs
-```Clojure
+```clojure
 :print-csv-logs false ;; Prints a CSV log of the population each generation
 :print-json-logs false ;; Prints a JSON log of the population each generation
 :csv-log-filename "log.csv" ;; The file to print CSV log to
@@ -110,7 +110,7 @@ report-simplifications 100 ;; The number of simplification steps that will happe
 ```
 
 == Other arguments
-```Clojure
+```clojure
 :parent-reversion-probability 0.0 ;; The probability of a child being reverted to its parent if the parent has better fitness or equal fitness and is smaller
 :use-bushy-code false ;; When true, random code and code changed by ULTRA mutation, will be "bushy", as in close to a binary tree
 ```
