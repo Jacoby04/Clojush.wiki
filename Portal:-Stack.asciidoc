@@ -44,8 +44,10 @@ Besides this definition, various functions which operates the stacks are defined
 `:integer` and `:float` share most of their instructions. So the detail is in link:https://github.com/lspector/Clojush/wiki/Integer-and-Float-Instructions[Integer and Float Instructions].
 
 === `:boolean`
+link:https://github.com/lspector/Clojush/wiki/Boolean-Instructions[Boolean Instructions].
 
 === `:string`
+link:https://github.com/lspector/Clojush/wiki/String-Instructions[String Instructions].
 
 === `:code`
 
