@@ -86,3 +86,31 @@ Arguments are defined in `clojush/pushgp/pushgp.clj`.
 :use-elitegroup-lexicase-selection false ;; If true, uses elitegroup lexicase selection, an experimental change to lexicase that thus far is often worse
 ```
 
+== Arguments related to generational and final reports
+```clojure
+report-simplifications 100 ;; The number of simplification steps that will happen during report simplifications
+:final-report-simplifications 1000 ;; The number of simplification steps that will happen during final report simplifications
+:problem-specific-report default-problem-specific-report ;; A function can be called to provide a problem-specific report, which happens after the normal generational report is printed
+:print-errors true ;; When true, prints the error vector of the best individual
+:print-history false ;; When true, prints the history of the best individual's ancestors' total errors
+:print-timings false ; If true, report prints how long different parts of evolution have taken during the current run.
+:print-cosmos-data false ; If true, report prints COSMOS data each generation.
+:print-ancestors-of-solution false ; If true, final report prints the ancestors of the solution
+:maintain-ancestors false  ; If true, save all ancestors in each individual (costly)
+```
+
+== Arguments related to printing JSON or CSV logs
+```Clojure
+:print-csv-logs false ;; Prints a CSV log of the population each generation
+:print-json-logs false ;; Prints a JSON log of the population each generation
+:csv-log-filename "log.csv" ;; The file to print CSV log to
+:json-log-filename "log.json" ;; The file to print JSON log to
+:log-fitnesses-for-all-cases false ;; If true, the CSV and JSON logs will include the fitnesses of each individual on every test case
+:json-log-program-strings false ;; If true, JSON logs will include program strings for each individual
+```
+
+== Other arguments
+```Clojure
+:parent-reversion-probability 0.0 ;; The probability of a child being reverted to its parent if the parent has better fitness or equal fitness and is smaller
+:use-bushy-code false ;; When true, random code and code changed by ULTRA mutation, will be "bushy", as in close to a binary tree
+```
