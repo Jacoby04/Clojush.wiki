@@ -38,11 +38,10 @@ The stacks are defined in `global.clj`.
 Besides this definition, various functions which operates the stacks are defined in Clojush. Detailed information is in link:https://github.com/lspector/Clojush/wiki/Operations-on-Stacks[Operations on Stacks].
 
 === `:integer`
-`:integer` stack stores integer data.
-
-Detailed documentation of related instructions could be found in integer instructions.
+`:integer` and `:float` share most of their instructions. So the detail is in link:https://github.com/lspector/Clojush/wiki/Integer-and-Float-Instructions[Integer and Float Instructions].
 
 === `:float`
+`:integer` and `:float` share most of their instructions. So the detail is in link:https://github.com/lspector/Clojush/wiki/Integer-and-Float-Instructions[Integer and Float Instructions].
 
 === `:boolean`
 
