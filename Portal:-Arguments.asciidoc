@@ -8,6 +8,7 @@ Arguments are defined in `clojush/pushgp/pushgp.clj`.
 :save-initial-population false ;; When true, saves the initial population
 ```
 == Standard GP Arguments
+Standard GP Arguments.
 ```clojure
 :error-function (fn [p] '(0)) ;; Function that takes a program and returns a list of errors
 :error-threshold 0 ;; Pushgp will stop and return the best program if its total error is <= the error-threshold
