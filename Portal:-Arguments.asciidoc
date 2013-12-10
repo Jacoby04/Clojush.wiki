@@ -54,3 +54,10 @@ Arguments are defined in `clojush/pushgp/pushgp.clj`.
 :boolean-gsxover-new-code-max-points 20 ;; The maximum size of the random code fragment used in boolean-gsxover
 :tag-branch-mutation-type-instruction-pairs [] ;; A list of types and comparators that can be used by tag-branch-insertion-mutation
 ```
+
+== Arguments related to node selection
+```clojure
+:node-selection-method :unbiased ;; The node selection method can be :unbiased, :leaf-probability, or :size-tournament
+:node-selection-leaf-probability 0.1 ;; If the node-selection-method is :leaf-probability, this is the percent of selections that will happen in leaves of the tree
+:node-selection-tournament-size 2 ;; If node-selection-method is :size-tournament, this is the size of the node selection tournaments
+```
