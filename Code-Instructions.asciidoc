@@ -1,1 +1,1 @@
-new page
+This page introduces instructions for `:code` and `:exec`.
