@@ -1,1 +1,27 @@
-This portal brings information about arguments in Clojush.
+Arguments are defined in `clojush/pushgp/pushgp.clj`.
+
+== Clojush System Aruguments
+[options="header"]
+|====
+|Argument |Default Value |Explanation
+|use-single-thread |false |if it's true, only one thread would be used
+|random-seed |(random/generate-mersennetwister-seed) |random number generator seed
+|initial-population |nil |read initial population from a file
+|save-initial-population |false |save the initial population
+|====
+
+== Standard GP Arguments
+[options="header"]
+|====
+|Argument |Default Value |Explanation
+|error-function |(fn [p] '(0)) |The function to exam the fitness of a program
+|error-threshold |0 |When the error of the best program is <= this value, evolution will stop
+|atom-generators |`(concat @registered-instructions (list (fn [] (lrand-int 100)) (fn [] (lrand))))` |A list of instructions which would be used in code generating
+|population-size |1000 |the size of a population
+|max-generations |1001 |the maximum of generations. Clojush would stop when reaching it even if no solutions are found
+|max-points |50 |maximum size of push programs
+|max-points-in-initial-program |50 |maximum size of programs in the initial generation
+|evalpush-limit |150 |The number of instructions that can be evaluated
+|evalpush-time-limit |0 |the limit of evaluating time. In nanoseconds. 0 means no limit.
+|reuse-errors |true |if it's true, directly reproduced children would not be re-evaluated.
+|====
