@@ -40,3 +40,17 @@ Arguments are defined in `clojush/pushgp/pushgp.clj`.
 :tagging-mutation-probability  0.0 ;; Operator that chooses a piece of code, moves it to beginning of program and tags it, and puts a tagged call in its place
 :tag-branch-mutation-probability 0.0 ;; Operator that inserts a tag-branch into the program. tag-branches compare two items on a stack and then jump to one of two tags depending on the comparison
 ```
+
+== Arguments related to genetic operators
+```clojure
+:mutation-max-points 20 ;; The maximum number of points that new code will introduce during mutation
+:reproduction-simplifications 1 ;; The number of simplification steps that will happen during simplification reproduction
+:ultra-alternation-rate 0.1 ;; When using ULTRA, how often ULTRA alternates between the parents
+:ultra-alignment-deviation 1 ;; When using ULTRA, the standard deviation of how far alternation may jump between indices when switching between parents
+:ultra-mutation-rate 0.1 ;; The probability of each token being mutated during ULTRA
+:use-ultra-no-paren-mutation false ; If true, ULTRA will use no-paren mutation, which means that parentheses won't be added or deleted during mutation.
+:gaussian-mutation-per-number-mutation-probability 0.5 ;; The probability that any given float literal will be affected by a pass of gaussian-mutate
+:gaussian-mutation-standard-deviation 0.1 ;; The standard deviation of a gaussian-mutated float
+:boolean-gsxover-new-code-max-points 20 ;; The maximum size of the random code fragment used in boolean-gsxover
+:tag-branch-mutation-type-instruction-pairs [] ;; A list of types and comparators that can be used by tag-branch-insertion-mutation
+```
