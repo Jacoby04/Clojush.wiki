@@ -56,6 +56,13 @@ The `:exec` stack was introduced in Push3. The general idea of `:exec` is that i
 === `:zip`
 
 === `:tag`
+Tags are positive numbers. The idea of tagging is designed for modularity in Genetic Programming. A block of code is tagged with a number. When you are trying to get something with a tag value, the closest match would be returned. 
+
+What is a closest match? You can image it as a clock. The closest match is always the nearest tag in the clockwise direction. Normally it would be larger than the value, but it would turn over when it reaches the biggest value.
+
+Further information on this topic could be found at link:http://hampshire.edu/lspector/pubs/p815.pdf[Tag-based Modularity in Tree-based Genetic Programming] and link:http://hampshire.edu/lspector/pubs/spector-tags-gecco-2011-with-citation.pdf[Tag-Based Modules in Genetic Programming].
+
+
 
 === `:auxiliary`
 
