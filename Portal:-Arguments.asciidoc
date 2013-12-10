@@ -1,27 +1,30 @@
 Arguments are defined in `clojush/pushgp/pushgp.clj`.
 
 == Clojush System Aruguments
-[options="header"]
-|====
-|Argument |Default Value |Explanation
-|use-single-thread |false |if it's true, only one thread would be used
-|random-seed |(random/generate-mersennetwister-seed) |random number generator seed
-|initial-population |nil |read initial population from a file
-|save-initial-population |false |save the initial population
-|====
-
+```clojure
+:use-single-thread false ;; When true, Clojush will only use a single thread
+:random-seed (random/generate-mersennetwister-seed) ;; The seed for the random number generator
+:initial-population nil ;; (MAY BE BROKEN) Can point to a file where an initial population is stored and can be read
+:save-initial-population false ;; When true, saves the initial population
+```
 == Standard GP Arguments
+```clojure
+:error-function (fn [p] '(0)) ;; Function that takes a program and returns a list of errors
+:error-threshold 0 ;; Pushgp will stop and return the best program if its total error is <= the error-threshold
+:atom-generators (concat @registered-instructions ;; The instructions that pushgp will use in random code
+                         (list     
+                           (fn [] (lrand-int 100))
+                           (fn [] (lrand))))
+:population-size 1000
+:max-generations 1001
+:max-points 50 ;; Maximum size of push programs, as counted by points in the program
+:max-points-in-initial-program 50 ;; Maximum size of initial programs in generation 0
+:evalpush-limit 150 ;; The number of Push instructions that can be evaluated before stopping evaluation
+:evalpush-time-limit 0 ;; The time in nanoseconds that a program can evaluate before stopping, 0 means no time limit
+:reuse-errors true ;; When true, children produced through direct reproduction will not be re-evaluated but will have the error vector of their parent
+```
+
+== Genetic Operator Probabilities
 [options="header"]
 |====
-|Argument |Default Value |Explanation
-|error-function |(fn [p] '(0)) |The function to exam the fitness of a program
-|error-threshold |0 |When the error of the best program is <= this value, evolution will stop
-|atom-generators |`(concat @registered-instructions (list (fn [] (lrand-int 100)) (fn [] (lrand))))` |A list of instructions which would be used in code generating
-|population-size |1000 |the size of a population
-|max-generations |1001 |the maximum of generations. Clojush would stop when reaching it even if no solutions are found
-|max-points |50 |maximum size of push programs
-|max-points-in-initial-program |50 |maximum size of programs in the initial generation
-|evalpush-limit |150 |The number of instructions that can be evaluated
-|evalpush-time-limit |0 |the limit of evaluating time. In nanoseconds. 0 means no limit.
-|reuse-errors |true |if it's true, directly reproduced children would not be re-evaluated.
-|====
+|reproduction-probability |
