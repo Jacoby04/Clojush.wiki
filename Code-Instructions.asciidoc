@@ -16,4 +16,12 @@ This page introduces instructions for `:code` and `:exec`.
 [options="header"]
 |====
 |instruction |explanation
+|`code_do` |execute the code (by pushing both it and code_popper to `:exec`)
+|`code_do*` |execute the code (by popping it and pushing to `:exec`)
+|`code_do*range` |While the counter moves from the second item of `:integer` to the first item of `:integer` by 1 (+ or -), keep executing the first item of `:code`
+|`exec_do*range` |similar to `code_do*range` but the source is from `:exec`
+|`code_do*count` |Execute the first item of `:code` for (the first item of `:integer`) times
+|`exec_do*count` |similar to `code_do*count` but the source if from `:exec`
+|`code_do*times` |
+|`exec_do*times` |
 |====
