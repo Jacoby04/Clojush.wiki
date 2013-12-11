@@ -64,6 +64,8 @@ What is a closest match? You can image it as a clock. The closest match is alway
 
 Further information on this topic could be found at link:http://hampshire.edu/lspector/pubs/p815.pdf[Tag-based Modularity in Tree-based Genetic Programming] and link:http://hampshire.edu/lspector/pubs/spector-tags-gecco-2011-with-citation.pdf[Tag-Based Modules in Genetic Programming].
 
+Instructions for `:exec` are included in link:https://github.com/lspector/Clojush/wiki/Code-Instructions[Code Instructions].
+
 
 
 === `:auxiliary`
@@ -72,5 +74,6 @@ When a program is running, inputs are always needed. Normally, we push the input
 `:auxiliary` stack is designed to do this. When we are pushing the inputs into the related stack, we would also push them into `:auxiliary` at the same time. In combination, an instruction called `'in` is often designed. This instruction would push the contents in `:auxiliary` into a specific stack. Thus, when `'in` is executed, the values would be inputed again during a run.
 
 === `:return`
+link:https://github.com/lspector/Clojush/wiki/Return-Instructions[Return Instructions].
 
 === `:environment`
