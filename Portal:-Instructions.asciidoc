@@ -11,3 +11,10 @@
 |`all-items` |Returns a list of all items in the argument. Duplicates would be contained. Both sublists and atoms are considered as items.
 |`not-lazy` |If it is a list, return a non-lazy version of it. If it isn't a list, return it as a list.
 |====
+
+== Stack-specific instructions
+
+- link:https://github.com/lspector/Clojush/wiki/Integer-and-Float-Instructions[Integer and Float Instructions]
+- link:https://github.com/lspector/Clojush/wiki/Boolean-Instructions[Boolean Instructions]
+- link:https://github.com/lspector/Clojush/wiki/String-Instructions[String Instructions]
+- link:https://github.com/lspector/Clojush/wiki/Code-Instructions[Code and `:exec` Instructions]
