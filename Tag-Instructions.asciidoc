@@ -10,3 +10,13 @@
 |`tagged_code_<number>` |push the cloesest-maching to `:code`
 |`tagged_when_<number>` |check `:boolean`. true -> `tagged_<number>`; false -> `no_op`
 |====
+
+== Tag pseudo-instructions
+[options="header"]
+|====
+|pseudo-instruction |explanation
+|`tag-instruction?` |test whether an instruction is a tag-instruction or not
+|`closest-association` |return the closest match
+|`handle-tag-instruction` |execute tag instructions listed above
+|`*-instruction-erc` |return a tag instruction
+|====
