@@ -1,22 +1,15 @@
 This page introduces instructions for `:code` and `:exec`.
 
 == Stack manipulations
-=== code_append
-- Append the first two items in `:code`
-- Return the result to `:code`
-
-=== code_atom
-If the first item in `:code` is a sequence:: false pushed to `:boolean`
-If the first item in `:code` is not a sequence:: true pushed to `:boolean`
-
-=== code_car
-perform `first` on the first item in `:code`
-
-=== code_cdr
-perform `rest` on the first item in `:code`
-
-=== code_cons
-Concatenate the second item in `:code` to the first item in `:code`
+[options="header"]
+|====
+|Instruction |Explanation |input |output
+|`code_append` |Append the first 2 items in `:code` |`:code` |`:code`
+|`code_atom` |If the first item in `:code` is a sequence -> false, otherwise true |`:code` |`:boolean`
+|`code_car` |Perform `first` on the first item of `:code` |`:code` |`:code`
+|`code_cdr` |Perform `rest` on the first item of `:code` |`:code` |`:code`
+|`code_cons` |Concatenate the second item of `:code` into the first one |`:code` |`:code`
+|====
 
 == Execute codes
 
