@@ -1,2 +1,0 @@
-This is the Clojush and GP portal. This portal brings you the information about the handling of Genetic Programming in Clojush and how Clojush runs.
-
