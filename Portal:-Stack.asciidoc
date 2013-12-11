@@ -50,6 +50,7 @@ link:https://github.com/lspector/Clojush/wiki/Boolean-Instructions[Boolean Instr
 link:https://github.com/lspector/Clojush/wiki/String-Instructions[String Instructions].
 
 === `:code`
+link:https://github.com/lspector/Clojush/wiki/Code-Instructions[Code Instructions].
 
 === `:exec`
 The `:exec` stack was introduced in Push3. The general idea of `:exec` is that it's a place to store instructions which are needed to be executed subsequently. While `:exec` stack is not empty, items would be popped and executed. A detailed introduction to `:exec` is in link:http://hampshire.edu/lspector/pubs/push3-gecco2005.pdf[GECCO-2005 paper].
