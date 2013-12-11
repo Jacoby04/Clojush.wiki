@@ -15,3 +15,5 @@ perform `first` on the first item in `:code`
 === code_cdr
 perform `rest` on the first item in `:code`
 
+=== code_cons
+Concatenate the second item in `:code` to the first item in `:code`
