@@ -18,3 +18,5 @@
 - link:https://github.com/lspector/Clojush/wiki/Boolean-Instructions[Boolean Instructions]
 - link:https://github.com/lspector/Clojush/wiki/String-Instructions[String Instructions]
 - link:https://github.com/lspector/Clojush/wiki/Code-Instructions[Code and `:exec` Instructions]
+- link:https://github.com/lspector/Clojush/wiki/Return-Instructions[Return Instructions]
+- link:https://github.com/lspector/Clojush/wiki/Tag-Instructions[Tag Instructions]
