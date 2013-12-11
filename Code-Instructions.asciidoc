@@ -22,6 +22,4 @@ This page introduces instructions for `:code` and `:exec`.
 |`exec_do*range` |similar to `code_do*range` but the source is from `:exec`
 |`code_do*count` |Execute the first item of `:code` for (the first item of `:integer`) times
 |`exec_do*count` |similar to `code_do*count` but the source if from `:exec`
-|`code_do*times` |
-|`exec_do*times` |
 |====
