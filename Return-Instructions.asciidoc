@@ -1,1 +1,5 @@
-new page
+== Returners
+Returners pop an item from a specific stack and push them to the return stack. 
+
+Existed returners include `return_fromexec`, `return_frominteger`, `return_fromfloat`, `return_fromboolean`, `return_fromstring` and `return_fromcode`.
+
