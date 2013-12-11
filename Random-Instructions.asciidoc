@@ -1,1 +1,9 @@
-new page
+[options="header"]
+|====
+|Instruction |Target Type |Range
+|`boolean_rand` |Boolean |{true, false}
+|`integer_rand` |Integer |min-random-integer ~ max-random-integer
+|`float_rand` |Float |min-random-float ~ max-random-float
+|`code_rand` |Code |Instructions limited to `:atom-generators`. Length limited to `(math/abs (mod (stack-ref :integer 0 state) max-points-in-random-expressions))`
+|`string_rand` |String |min-random-string-length ~ max-random-string-length
+|====
