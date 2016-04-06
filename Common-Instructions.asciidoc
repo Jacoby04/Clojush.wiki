@@ -10,7 +10,7 @@ These instructions are registered for all types except auxiliary and tag.
 |flusher |empty a given stack |`$STACK` |`$STACK`
 |eqer |compare the first two items of a stack |`$STACK` |`:boolean`
 |stackdepther |get the depth of a stack |`$STACK` |`:integer`
-|yank |yank one item to the top of a stack, index from `:integer` |`:integer`, `$STACK` |`$STACK`
-|yankduper |similar to yank, but it copies to the top |`:integer`, `$STACK` |`$STACK`
-|shover |shoves an item deep in the stack, targeted index from `:integer` |`:integer`, `$STACK` |`$STACK`
+|yank |yank one item to the top of a stack. The index is taken from the `:integer` stack; 0 is the top element of the stack, with indices increasing as you go down. If the specified stack happens to be the `:integer` stack, then the indexing begins _after_ the index value is popped off the `:integer` stack. If the index is larger than the size of the specified stack, then the deepest element is `yank`ed up to the top. |`:integer`, `$STACK` |`$STACK`
+|yankdupe |similar to yank, but it copies to the top |`:integer`, `$STACK` |`$STACK`
+|shove |shoves an item down into a stack. The top item on the specified stack will be placed in slot _i_, where _i_ is taken from the `:integer` stack, with everything at _i_ and below being shoved down one position deeper on the stack; 0 is the top position, with indices increasing as you go down. If the specified stack happens to be the `:integer` stack, then the indexing begins _after_ the index value is popped off the `:integer` stack. If the index is larger than the size of the specified stack, then the item is placed at the bottom of the stack. |`:integer`, `$STACK` |`$STACK`
 |====
