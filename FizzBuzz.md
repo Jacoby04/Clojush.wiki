@@ -50,18 +50,18 @@ Without understanding a whole lot about what is happening under the hood with Cl
 * [707]
 * [623]
 
-### Error Function
+### Error Function:
 
 The error function we started with is simple. It returns an error of 1 if the actual value differs from the expected value, and it returns an error of 0 if they are the same.
 
-### Stack Included
+### Stacks Included:
 
 * integer
 * boolean
 * string
 * exec
 
-### Other Pieces Included
+### Other Pieces Included:
 
 **Constants** - 3, 5, 15, "Fizz", "Buzz", "FizzBuzz"
 
