@@ -67,6 +67,15 @@ The error function we started with is simple. It returns an error of 1 if the ac
 
 Also included is a function that randomly generates integers between 0 and 99 inclusive.
 
+### Results:
+
+**Status**: Succeeded in making program.
+
+**Generations**: 250
+
+**Simplified Program**: (5 16 string_emptystring in1 string_yankdup 15 string_stackdepth in1 "Fizz" integer_swap 16 15 string_stackdepth in1 "Fizz" integer_rot boolean_rot integer_mod boolean_yankdup string_eq string_eq exec_yank string_replacefirst exec_do*range ("Buzz" string_replacefirst "Fizz") "FizzBuzz" integer_eq 15 string_yank integer_fromboolean 3 integer_dec exec_while boolean_stackdepth 16 string_stackdepth integer_rot in1 exec_while boolean_frominteger string_frominteger)
+
+**Program Size**: 45
 
 
 
