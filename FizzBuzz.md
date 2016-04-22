@@ -79,44 +79,113 @@ Also included is a function that randomly generates integers between 0 and 99 in
 
 ### Results (2 - "fizzbuzz_1_2.txt"):
 
-**Status**:
+**Status**: Success.
 
-**Generations**:
+**Generations**: 247
 
-**Simplified Program**:
+**Simplified Program**: (in1 in1 integer_mult 15 integer_mod exec_shove ("Buzz" in1 integer_eq exec_if () string_contains "FizzBuzz" "Fizz") integer_flush exec_stackdepth "Fizz" integer_gte exec_yank integer_max integer_min string_replace string_replace in1 string_replace string_frominteger)
 
-**Program Size**:
+**Program Size**: 28
 
 ### Results (3 - "fizzbuzz_1_3.txt"):
 
-**Status**:
+**Status**: Failed to generate program.
 
-**Generations**:
+**Generations**: 1001 (Max)
 
-**Simplified Program**:
+**Final Partially Simplified (Incorrect) Program**: (in1 in1 integer_mult 15 integer_mod exec_shove ("Buzz" in1 integer_eq exec_if () string_contains "FizzBuzz" "Fizz") integer_flush exec_stackdepth "Fizz" integer_gte exec_yank integer_max integer_min string_replace string_replace in1 string_replace string_frominteger)
 
-**Program Size**:
+**Program Size**: 60 
+
+**Errors**: [0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 1 0 0 0 0 0 0 0 0 0 0]
+
+**Total Errors**: 3
 
 ### Results (4 - "fizzbuzz_1_4.txt"):
 
-**Status**:
+**Status**: Success.
 
-**Generations**:
+**Generations**: 425
 
-**Simplified Program**:
+**Simplified Program**: (exec_stackdepth in1 in1 in1 string_frominteger integer_mult integer_swap integer_yankdup integer_add 15 string_dup "Fizz" string_rot string_dup "Buzz" "Fizz" integer_mod string_rot exec_stackdepth exec_stackdepth string_yankdup "Fizz" "Buzz" exec_stackdepth string_yankdup string_yankdup exec_s "Fizz" boolean_yankdup ("FizzBuzz" string_rot) string_yank)
 
-**Program Size**:
+**Program Size**: 34
 
 ### Results (5 - "fizzbuzz_1_5.txt"):
 
-**Status**:
+**Status**: Failed.
 
-**Generations**:
+**Generations**: 1001 (Max)
 
-**Simplified Program**:
+**Final Partially Simplified (Incorrect) Program**: (string_stackdepth string_emptystring integer_lte integer_empty exec_stackdepth "Fizz" exec_y (in1 in1 string_rot integer_pop "Fizz" exec_y (in1 exec_do*times (exec_do*while (3) exec_dup (integer_gt exec_yank integer_shove in1 boolean_eq integer_div exec_yank integer_eq string_replacefirst boolean_not in1 "Buzz" string_emptystring 12 string_yank string_yankdup exec_yank boolean_not integer_fromstring in1 "Buzz" "Buzz" string_replace string_replacefirst exec_yank string_stackdepth exec_yank boolean_and in1 "Buzz" string_emptystring string_frominteger)))))
 
-**Program Size**:
+**Program Size**: 56 
+
+**Errors**: [0 0 0 0 0 0 1 0 0 0 0 0 0 1 0 0 1 0 1 1 1 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 1 0 0 0]
+
+**Total Errors**: 8
+
+### Results (6 - "fizzbuzz_1_6.txt"):
+
+**Status**: Failed.
+
+**Generations**: 1001 (Max)
+
+**Final Partially Simplified (Incorrect) Program**: ("Buzz" string_split exec_if (in1 in1 string_empty in1 boolean_or exec_shove () exec_shove () exec_yankdup boolean_invert_first_then_and) (string_dup) exec_yank integer_add in1 exec_yankdup "FizzBuzz" in1 exec_do*range () exec_yank exec_empty string_swap exec_shove () string_length exec_shove () in1 exec_stackdepth integer_div exec_yank integer_dup boolean_invert_second_then_and in1 exec_do*range () string_frominteger "Buzz" boolean_stackdepth 6 boolean_stackdepth boolean_swap in1 5 exec_shove () exec_yank in1 "Fizz" exec_do*times string_rot)
+
+**Program Size**: 59
+
+**Errors**: [0 0 0 0 0 0 0 1 0 0 1 0 0 0 1 1 1 1 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0]
+
+**Total Errors**: 7
+
+### Results (7 - "fizzbuzz_1_7.txt"):
+
+**Status**: Failed.
+
+**Generations**: 1001 (Max)
+
+**Final Partially Simplified (Incorrect) Program**: (integer_flush "Buzz" integer_gt integer_shove boolean_empty "FizzBuzz" "Buzz" 19 18 integer_stackdepth in1 exec_yankdup integer_inc 18 string_split in1 exec_yankdup exec_do*times (integer_flush) integer_div "Fizz" 3 integer_pop string_contains boolean_stackdepth boolean_dup "Fizz" string_yank integer_flush "Fizz" exec_do*range (in1 integer_rot exec_do*while (exec_yankdup) exec_do*times (integer_fromstring integer_flush) exec_do*times (exec_yank) boolean_rot in1 integer_swap string_frominteger exec_do*range (boolean_shove)))
+
+**Program Size**: 53
+
+**Errors**: [0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 1 0 0 1 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0]
+
+**Total Errors**: 4
+
+### Results (8 - "fizzbuzz_1_8.txt"):
+
+**Status**: Success.
+
+**Generations**: 551
+
+**Simplified Program**: (in1 in1 in1 in1 exec_eq integer_fromboolean in1 in1 in1 "Buzz" exec_yank "FizzBuzz" exec_yank string_yank string_length integer_mod string_yankdup integer_fromboolean exec_dup (exec_yank exec_s (integer_yank integer_mult 15 string_dup) () (exec_dup (in1 exec_yank integer_empty "Fizz" in1 string_frominteger))))
+
+**Program Size**: 38
+
+### Results (9 - "fizzbuzz_1_9.txt"):
+
+**Status**: Success.
+
+**Generations**: 613
+
+**Simplified Program**: (in1 string_frominteger "Buzz" 5 string_yankdup in1 84 in1 2 integer_inc integer_mod integer_mod string_yankdup in1 4 integer_inc integer_mod integer_mod string_yank "Buzz" "FizzBuzz" exec_do*range () string_emptystring string_replace "Fizz" 3 integer_mod string_yankdup)
+
+**Program Size**: 30
+
+### Results (10 - "fizzbuzz_1_10.txt"):
+
+**Status**: Failed.
+
+**Generations**: 1001 (Max)
+
+**Final Partially Simplified (Incorrect) Program**: (5 exec_do*range in1 in1 exec_stackdepth exec_yankdup integer_mod in1 string_fromboolean in1 integer_mult string_split 15 integer_mod 5 integer_yankdup in1 in1 string_contains integer_gt "Fizz" integer_rot in1 "Buzz" string_frominteger integer_shove exec_do*count (boolean_and string_yank integer_yankdup))
+
+**Program Size**: 51
+
+**Errors**: [0 0 0 0 0 0 1 0 0 0 0 0 0 1 0 0 0 0 1 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0]
+
+**Total Errors**: 5
 
 
-
-
+## Basic Person Setup (2)
