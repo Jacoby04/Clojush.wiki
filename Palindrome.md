@@ -63,3 +63,26 @@ The error function we started with is simple. It returns an error of 1 if the ac
 * exec
 
 ### Results (1 - "palindrome_1_1.txt"):
+
+
+<a name="second"/>
+## With Integer Setup (2)
+
+This time, we are including a stack that should be entirely unnecessary when the easy string operations are included to see if it can still figure things out.
+
+### Inputs (Test Cases):
+
+Same as previous setup.
+
+### Error Function:
+
+Same as previous setup.
+
+### Stacks Included:
+
+* integer
+* boolean
+* string
+* exec
+
+### Results (1 - "palindrome_2_1.txt"):
