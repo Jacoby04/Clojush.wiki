@@ -196,6 +196,27 @@ Also included is a function that randomly generates integers between 0 and 99 in
 <a name="second"/>
 ## Basic Person Setup (2)
 
+Now that we know Clojush can generate solution programs to the Fizzbuzz problem, we want to give Clojush less to go on. Specifically, we are only going to provide constants that a person would primarily have on their mind when first thinking about this problem. To this end, we will provide 3, 5, "Fizz", and "Buzz". A person who was told about these problems would know to use all these, so it seems reasonable to hand these to Clojush to work with. Clojush will have to evolve "FizzBuzz" on its own, which it can do since it has a string concatenation function in its arsenal. 15 was provided before out of convenience because if something is divisible by 3 and 5, it is divisible by 15.
+
+We also made the change of removing the random number generator. When we ourselves first conceived of solving the problem, we had no ideas of needing numbers other than the constants provided and the input; we didn't think there was a need to introduce other numbers. Thus, we won't give it to Clojush.
+
+### Inputs (Test Cases):
+
+These are the same as in the previous setup since they seemed to work reasonably well. Additionally, this allows us to isolate our changes we are examining.
+
+### Error Function:
+
+Same as the previous setup.
+
+### Stacks Included:
+
+Same as the previous setup.
+
+### Other Pieces Included:
+
+**Constants** - 3, 5, "Fizz", "Buzz"
+
+### Results (1 - "fizzbuzz_2_1.txt"):
 
 
 <a name="third"/>
