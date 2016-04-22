@@ -221,3 +221,25 @@ Same as the previous setup.
 
 <a name="third"/>
 ## Simple Setup (3)
+
+While we are running our Basic Person Setup, we will also look into another setup. For this one, we will be looking at a more "bare-bones" state of the world. We will re-introduce the random number generator from the initial setup, but we will stop handing Clojush any numeric constants. In other words, it will have to figure out for itself what numbers to check for divisibility. Because we feel it would take forever to generate the random strings, we will still hand Clojush "Fizz" and "Buzz"; removing these could be an exercise for the reader.
+
+### Inputs (Test Cases):
+
+Same as the previous setup.
+
+### Error Function:
+
+Same as the previous setup.
+
+### Stacks Included:
+
+Same as the previous setup.
+
+### Other Pieces Included:
+
+**Constants** - "Fizz", "Buzz"
+
+Also included is a function that randomly generates integers between 0 and 99 inclusive.
+
+### Results (1 - "fizzbuzz_3_1.txt"):
