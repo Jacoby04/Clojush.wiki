@@ -114,9 +114,6 @@ The error function we started with is simple. It returns an error of 1 if the ac
 
 
 
-
-
-
 <a name="second"/>
 ## With Integer Setup (2)
 
@@ -138,3 +135,54 @@ Same as previous setup.
 * exec
 
 ### Results (1 - "palindrome_2_1.txt"):
+
+**Status**: Success.
+
+**Generations**: 25
+
+**Simplified Program**: (in1 in1 string_reverse string_eq)
+
+**Program Size**: 5
+
+### Results (2 - "palindrome_2_2.txt"):
+
+**Status**: Success.
+
+**Generations**: 8
+
+**Simplified Program**: (in1 string_reverse in1 string_eq)
+
+**Program Size**: 5
+
+### Results (3 - "palindrome_2_3.txt"):
+
+**Status**: Success.
+
+**Generations**: 20
+
+**Simplified Program**: (in1 in1 string_reverse string_contains)
+
+**Program Size**: 5
+
+### Results (4 - "palindrome_2_4.txt"):
+
+**Status**: Success.
+
+**Generations**: 5
+
+**Simplified Program**: (in1 string_reverse in1 string_contains)
+
+**Program Size**: 5
+
+### Results (5 - "palindrome_2_5.txt"):
+
+**Status**: Success.
+
+**Generations**: 6
+
+**Simplified Program**: (in1 string_reverse in1 string_eq)
+
+**Program Size**: 5
+
+
+
