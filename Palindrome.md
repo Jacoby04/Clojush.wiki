@@ -213,7 +213,7 @@ Same as previous setup.
 
 
 <a name="fourth"/>
-## With Character Setup (Fixed)(4)
+## With Character Setup (Fixed) (4)
 
 ADD DESCRIPTION
 
