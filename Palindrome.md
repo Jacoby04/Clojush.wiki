@@ -64,6 +64,58 @@ The error function we started with is simple. It returns an error of 1 if the ac
 
 ### Results (1 - "palindrome_1_1.txt"):
 
+**Status**: Success.
+
+**Generations**: 1
+
+**Simplified Program**: (in1 in1 string_reverse string_contains)
+
+**Program Size**: 5
+
+### Results (2 - "palindrome_1_2.txt"):
+
+**Status**: Success.
+
+**Generations**: 10
+
+**Simplified Program**: (in1 in1 string_reverse string_contains)
+
+**Program Size**: 5
+
+### Results (3 - "palindrome_1_3.txt"):
+
+**Status**: Success.
+
+**Generations**: 6
+
+**Simplified Program**: (exec_dup (string_reverse in1 string_contains))
+
+**Program Size**: 6
+
+### Results (4 - "palindrome_1_4.txt"):
+
+**Status**: Success.
+
+**Generations**: 20
+
+**Simplified Program**: (in1 string_reverse in1 string_eq)
+
+**Program Size**: 5
+
+### Results (5 - "palindrome_1_5.txt"):
+
+**Status**: Success.
+
+**Generations**: 5
+
+**Simplified Program**: (in1 in1 string_reverse string_contains)
+
+**Program Size**: 5
+
+
+
+
+
 
 <a name="second"/>
 ## With Integer Setup (2)
