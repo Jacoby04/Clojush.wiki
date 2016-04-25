@@ -309,3 +309,67 @@ Same as the previous setup.
 Also included is a function that randomly generates integers between 0 and 99 inclusive.
 
 ### Results (1 - "fizzbuzz_3_1.txt"):
+
+**Status**: Failed.
+
+**Generations**: 1001 (Max)
+
+**Final Partially Simplified (Incorrect) Program**: (string_rot in1 integer_dup string_frominteger string_substring string_replace integer_dup exec_rot (string_frominteger 28 in1 string_frominteger integer_div) ("Fizz" integer_sub exec_shove () boolean_empty boolean_not) ("Fizz" string_rot string_empty) string_swap "Buzz" integer_inc "Fizz" boolean_stackdepth integer_empty "Buzz" boolean_frominteger boolean_stackdepth boolean_not integer_min integer_shove exec_empty exec_empty exec_k (8 string_concat exec_dup (in1 string_swap exec_yankdup string_shove string_rot exec_when () string_stackdepth)) ())
+
+**Program Size**: 55
+
+**Errors**: [1 0 0 0 0 1 0 1 0 0 0 1 1 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0]
+
+**Total Errors**: 7
+
+### Results (2 - "fizzbuzz_3_2.txt"):
+
+**Status**: Failed.
+
+**Generations**: 1001 (Max)
+
+**Final Partially Simplified (Incorrect) Program**: (exec_yank integer_stackdepth string_dup integer_stackdepth boolean_stackdepth integer_stackdepth string_swap exec_stackdepth boolean_and exec_stackdepth string_split in1 string_empty string_parse_to_chars "Fizz" string_stackdepth integer_dup integer_swap exec_do*times ("Buzz" string_concat in1 in1 string_take) string_frominteger integer_empty exec_do*range (exec_dup (integer_empty exec_yankdup integer_pop string_shove "Fizz" boolean_stackdepth string_yankdup exec_eq integer_pop string_rot integer_max boolean_xor) integer_lt string_yankdup integer_sub "Buzz" exec_do*times ("Buzz" in1 string_frominteger 46)))
+
+**Program Size**: 54
+
+**Errors**: [1 1 1 0 0 1 0 1 0 0 0 1 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0]
+
+**Total Errors**: 8
+
+### Results (3 - "fizzbuzz_3_3.txt"):
+
+**Status**: Success.
+
+**Generations**: 849
+
+**Simplified Program**: (integer_fromboolean in1 boolean_stackdepth boolean_or in1 integer_stackdepth integer_mod in1 string_empty in1 string_empty string_frominteger integer_dup integer_stackdepth integer_mod exec_do*times () boolean_frominteger exec_shove (exec_rot ("Fizz" 14) boolean_stackdepth (boolean_frominteger) boolean_yankdup "Fizz" "Buzz") integer_eq integer_yankdup "Fizz" exec_do*while ("Buzz" exec_when ((string_concat integer_inc exec_do*times string_replacefirst))))
+
+**Program Size**: 44
+
+### Results (4 - "fizzbuzz_3_4.txt"):
+
+**Status**: Failed.
+
+**Generations**: 1001 (Max)
+
+**Final Partially Simplified (Incorrect) Program**: (in1 integer_lt in1 integer_gte exec_stackdepth in1 exec_yank exec_yankdup integer_dec in1 exec_stackdepth boolean_dup integer_mod integer_fromstring exec_pop () in1 exec_stackdepth string_emptystring integer_mod integer_rot exec_yank integer_shove string_length integer_mult string_yank exec_do*count ("Fizz" integer_stackdepth) "Buzz" string_concat exec_yankdup in1 integer_dup boolean_frominteger string_frominteger string_stackdepth boolean_yankdup)
+
+**Program Size**: 42
+
+**Errors**: [1 0 0 0 0 1 1 0 0 0 0 0 0 0 0 0 1 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0]
+
+**Total Errors**: 7
+
+### Results (5 - "fizzbuzz_3_5.txt"):
+
+**Status**: Failed.
+
+**Generations**: 1001 (Max)
+
+**Final Partially Simplified (Incorrect) Program**: (exec_do*while (exec_do*while (string_split exec_do*while (integer_fromboolean integer_stackdepth in1 string_flush string_frominteger string_eq in1 integer_dup exec_yankdup) integer_lte "Buzz" exec_yankdup integer_add integer_mod integer_add boolean_dup integer_mod "Fizz" boolean_empty integer_eq "Buzz" boolean_frominteger string_concat exec_do*count (exec_dup (string_split) integer_gt boolean_not) in1 integer_sub exec_empty string_contains integer_yank "Buzz" integer_mod exec_do*range (integer_mod "Fizz" integer_fromboolean boolean_shove exec_do*count (string_shove)))))
+
+**Program Size**: 54
+
+**Errors**: [0 0 0 0 0 0 1 0 0 0 0 1 0 1 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0]
+
+**Total Errors**: 5
