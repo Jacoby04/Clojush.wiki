@@ -1,7 +1,9 @@
 # Palindrome Problem
 
 [Initial Setup](#first) <br>
-[With Integer Setup](#second) 
+[With Integer Setup](#second) <br>
+[With Character Setup](#third) <br>
+[With Character Setup (Fixed)](#fourth)
 
 This problem involves checking to see whether a string is a palindrome. We initially just allowed Clojush to use all its string functions to solve this problem, but this seems a little to easy with function such as string reverse and string contains. We are going to try exploring different parameters this time around. First, we'll look at adding in more stacks than it needs (such as integers). Second, we'll look into trying to solve this without the "easy" functions (likely using character operations).
 
@@ -184,5 +186,53 @@ Same as previous setup.
 
 **Program Size**: 5
 
+
+
+<a name="third"/>
+## With Character Setup (3)
+
+In our attempt to make this problem less trivial, we thought about how this problem would really be posed to an interviewee. Often, they are asked to check if a string is a palindrome without using the built in string functions. To this end, we wanted to try to remove reverse, and see if we could evolve a program smart enough to reverse a string via character operations.
+
+In this setup, we tried simply removing the string stack an replacing it with the character stack. This ended up leading to 20 failed runs. Upon looking into it, we realized some operations used in the string stack were also required, but not being used (we needed to include the functions that use strings and characters). Thus, we won't post our results for this setup, but we will describe it.
+
+### Inputs (Test Cases):
+
+Same as previous setup.
+
+### Error Function:
+
+Same as previous setup.
+
+### Stacks Included:
+
+* integer
+* boolean
+* character
+* exec
+
+
+
+<a name="fourth"/>
+## With Character Setup (Fixed)(4)
+
+ADD DESCRIPTION
+
+### Inputs (Test Cases):
+
+Same as previous setup.
+
+### Error Function:
+
+Same as previous setup.
+
+### Stacks Included:
+
+* integer
+* boolean
+* character
+* exec
+* string (without string_reverse)
+
+### Results:
 
 
