@@ -235,4 +235,6 @@ Same as previous setup.
 
 ### Results:
 
+The problem of evolving the process of reversing a string with character operations must be too challenging for Clojush to perform. The results of running the Palindrome problem as described here were no different than setup 3. Basically, the simplified function always consists of one or two commands that push a boolean value onto the boolean stack. Since our expected output is a boolean, half the tests will pass; this will be the best Clojush does, so it will survive until we run out of generations. We attempted this 10 times, and each attempt gave the same type of results. Thus, we have no working problem for Palindrome when the reverse process is meant to be done with character operations.
+
 
