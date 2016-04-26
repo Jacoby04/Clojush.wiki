@@ -72,8 +72,8 @@ Constants: Random generator between 0 and 100
 
 **Status**: Success. <- Lies
 
-**Generations**: 
+**Generations**: 110
 
-**Simplified Program**: 
+**Simplified Program**: (boolean_dup in1 exec_yankdup boolean_yankdup exec_while () boolean_stackdepth exec_stackdepth integer_mult exec_shove () exec_shove (boolean_dup in1 boolean_invert_second_then_and boolean_yankdup 64 integer_yankdup) integer_fromboolean boolean_stackdepth exec_empty exec_do*range (integer_stackdepth boolean_stackdepth exec_do*count boolean_yank integer_mod integer_mod integer_eq boolean_stackdepth) boolean_rot boolean_empty integer_lte exec_do*while () boolean_or exec_empty boolean_pop exec_empty boolean_pop exec_stackdepth boolean_not)
 
-**Program Size**: 
+**Program Size**: 45
