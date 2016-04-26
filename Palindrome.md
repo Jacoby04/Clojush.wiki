@@ -215,7 +215,7 @@ Same as previous setup.
 <a name="fourth"/>
 ## With Character Setup (Fixed) (4)
 
-ADD DESCRIPTION
+Continuing with making the problem of non-trivial, we figured out how to remove the function doing the most work (string_reverse) while keeping the rest of the useful/necessary string functions included. Thus, we are running this similar to our second setup, but with character included and the string_reverse function excluded. We hope that this will allow us to evolve a way of solving this problem that involves character operations. Realistically, we don't believe we'll see a solution for the amount of time and resources we have for running this.
 
 ### Inputs (Test Cases):
 
