@@ -3,7 +3,8 @@
 [Initial Setup](#first) <br>
 [With Integer Setup](#second) <br>
 [With Character Setup](#third) <br>
-[With Character Setup (Fixed)](#fourth)
+[With Character Setup (reverse)](#fourth) <br>
+[With Character Setup (eq/contains)](#fifth)
 
 This problem involves checking to see whether a string is a palindrome. We initially just allowed Clojush to use all its string functions to solve this problem, but this seems a little to easy with function such as string reverse and string contains. We are going to try exploring different parameters this time around. First, we'll look at adding in more stacks than it needs (such as integers). Second, we'll look into trying to solve this without the "easy" functions (likely using character operations).
 
@@ -213,7 +214,7 @@ Same as previous setup.
 
 
 <a name="fourth"/>
-## With Character Setup (Fixed) (4)
+## With Character Setup (reverse) (4)
 
 Continuing with making the problem of non-trivial, we figured out how to remove the function doing the most work (string_reverse) while keeping the rest of the useful/necessary string functions included. Thus, we are running this similar to our second setup, but with character included and the string_reverse function excluded. We hope that this will allow us to evolve a way of solving this problem that involves character operations. Realistically, we don't believe we'll see a solution for the amount of time and resources we have for running this.
 
@@ -237,4 +238,28 @@ Same as previous setup.
 
 The problem of evolving the process of reversing a string with character operations must be too challenging for Clojush to perform. The results of running the Palindrome problem as described here were no different than setup 3. Basically, the simplified function always consists of one or two commands that push a boolean value onto the boolean stack. Since our expected output is a boolean, half the tests will pass; this will be the best Clojush does, so it will survive until we run out of generations. We attempted this 10 times, and each attempt gave the same type of results. Thus, we have no working problem for Palindrome when the reverse process is meant to be done with character operations.
 
+
+
+<a name="fifth"/>
+## With Character Setup (eq/contains) (5)
+
+We are giving this problem one more whirl by just modifying stacks and functions used to make the problem more difficult. Like string_reverse making the problem trivial, string_eq/string_contains also make the problem far easier than it would be without. Instead of having Clojush evolve the string_reverse function, we will see if it can evolve some function to check strings for equality; we suspect this will need to happen with character operations. We would think this would be an easier, but still non-trivial, problem than reversing a string via character operations.
+
+### Inputs (Test Cases):
+
+Same as previous setup.
+
+### Error Function:
+
+Same as previous setup.
+
+### Stacks Included:
+
+* integer
+* boolean
+* character
+* exec
+* string (without string_eq, string_contains)
+
+### Results:
 
