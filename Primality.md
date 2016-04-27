@@ -5,7 +5,7 @@
 
 This problem involves checking to see whether an integer is prime. In practice, we often do this by first checking to see if an integer is even, and then checking the odds by: integer modulo incrementing odd integers. If prime, the integer should have a remainder if divided by any lower integer. 
 
-
+A good source for prime numbers: http://compoasso.free.fr/primelistweb/page/prime/liste_online_en.php
 
 <a name="first"/>
 ## Initial Setup (1)
