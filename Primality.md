@@ -1,9 +1,5 @@
 # Primality Problem
-| 1 | 2 | 3 | 3 |   |
-|---|---|---|---|---|
-|   |   |   |   |   |
-|   |   |   |   |   |
-|   |   |   |   |   |
+
 [Initial Setup](#first) <br>
 [More Test Cases Setup](#second) 
 
@@ -19,46 +15,28 @@ Another good source for RANDOM primes, or the 'nth' prime: https://primes.utm.ed
 Not knowing exactly what would happen with primality, we modified the test cases and only gave it a random generator.
 
 ### Inputs (Test Cases):
-* [1]
-* [2]
-* [3]
-* [5]
-* [7]
-* [11]
-* [13]
-* [17]
-* [19]
-* [23]
-* [29]
-* [31]
-* [37]
-* [41]
-* [43]
-* [47]
-* [53]
-* [59]
-* [61]
-* [67]
-* [4]
-* [6]
-* [8]
-* [9]
-* [10]
-* [12]
-* [14]
-* [15]
-* [16]
-* [18]
-* [20]
-* [21]
-* [22]
-* [24]
-* [25]
-* [26]
-* [27]
-* [28]
-* [10000000]
-* [69]
+| Prime | Not Prime |
+|---|---|
+| 1 | 4 |
+| 2 | 6 |
+| 3 | 8 |
+| 5 | 9 |
+| 7 | 10 |
+| 11 | 12 |
+| 13 | 14 |
+| 17 | 15 |
+| 19 | 16 |
+| 23 | 18 |
+| 29 | 20 |
+| 31 | 21 |
+| 37 | 22 |
+| 41 | 24 |
+| 43 | 25 |
+| 47 | 26 |
+| 53 | 27 |
+| 59 | 28 |
+| 61 | 10000000 |
+| 67 | 69 |
 
 ### Error Function:
 
