@@ -86,7 +86,7 @@ This time, we had 5 out of our ten runs tell us that they were "successful". Unf
 <a name="third"/>
 ## MORE TEST CASES SETUP (3)
 
-We are going to try exploring utilizing more test cases for the second attempt (such as very high integers, non-sequential numbers). Now we transition from using 100 test cases to 200, with half of these being prime numbers and the other half not.
+We are going to try exploring utilizing EVEN MORE test cases for the third attempt. Now we transition from using 100 test cases to 200, with half of these being prime numbers and the other half not. This time, we want to make sure we have enough odd composite numbers such that Clojush can better learn to distinguish between odd composite numbers ans prime numbers.
 
 ### Inputs (Test Cases):
 
