@@ -2,7 +2,8 @@
 
 [Initial Setup](#first) <br>
 [Basic Person Setup](#second) <br>
-[Simple Setup](#third)
+[Simple Setup](#third) <br>
+[Final Thoughts](#fourth)
 
 This problem typically involves going through an array of integers and printing the integers. However, we will only work with a single integer input to simplify the problem. If the integer is divisible by 3, print “Fizz” instead. If divisible by 5, print “Buzz” instead. If divisible by 3 and 5, print “FizzBuzz” instead. If not divisible by any of those, print "x" where x is the integer.
 
@@ -373,3 +374,11 @@ Also included is a function that randomly generates integers between 0 and 99 in
 **Errors**: [0 0 0 0 0 0 1 0 0 0 0 1 0 1 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0]
 
 **Total Errors**: 5
+
+
+
+<a name="fourth"/>
+## Final Thoughts:
+
+Clojush successfully generated a program for all three of our setups. For the last setup, it even managed to generate a solution using less information than a person would have. Thus, we would say Clojush could pass this interview question (given enough tries!).
+
