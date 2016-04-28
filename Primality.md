@@ -1,5 +1,9 @@
 # Primality Problem
-
+| 1 | 2 | 3 | 3 |   |
+|---|---|---|---|---|
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
 [Initial Setup](#first) <br>
 [More Test Cases Setup](#second) 
 
