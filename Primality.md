@@ -69,6 +69,17 @@ Same as previous setup.
 
 ### Results (General):
 
+This time, we had 5 out of our ten runs tell us that they were "successful". Unfortunately, like last time, all of them are not truly working. However, some of them did get much closer to working primality tests. The main improvement we saw was some of the solutions generating program that relied more heavily on integer operations and less heavily on exec operations; in general, these tended to give correct results for more values, and these programs all were able to end in an appropriate number of steps. The biggest issue encountered with these programs was that they weren't able to realize that odd, composite numbers were not prime. Upon further reflection, this might be because almost all of our test composite numbers were even. Thus, we would like to give this one more go when throwing *even more* test cases at Clojush. For reference, we will put, what we believe was, the program that seemed to work the best.
+
+### Results (1 - "primality_2_1.txt"):
+
+**Status**: "Success"... not.
+
+**Generations**: 156
+
+**Simplified Program**: (in1 integer_dec integer_dec integer_dec boolean_empty exec_yankdup integer_dec integer_dec in1 integer_dec integer_dec integer_dec integer_dec boolean_empty exec_yankdup integer_dec in1 integer_dec integer_dec in1 integer_dec integer_dec boolean_empty in1 integer_dec in1 integer_add in1 in1 integer_dup integer_dec in1 integer_mult boolean_empty boolean_and boolean_dup exec_yank boolean_and in1 boolean_eq exec_stackdepth integer_yank exec_stackdepth integer_mod boolean_rot integer_dec integer_mod exec_stackdepth integer_gte boolean_yank)
+
+**Program Size**: 51
 
 
 
