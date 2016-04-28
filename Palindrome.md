@@ -15,46 +15,10 @@ This problem involves checking to see whether a string is a palindrome. We initi
 Knowing that the string stack has functions to easily solve this problem, we took a straight-forward approach to this problem initially.
 
 ### Inputs (Test Cases):
-* ["race car"]
-* ["Not a palindrome."]
-* ["Potato"]
-* ["google"]
-* ["boulder"]
-* ["abcd"]
-* ["bB"]
-* ["ca"]
-* ["122"]
-* ["password1234"]
-* ["question?"]
-* [".ororo!"]
-* ["How about we try a really long string?"]
-* ["no."]
-* ["mark is a goober"]
-* ["apples"]
-* [" clojush "]
-* [".?!"]
-* ["19!"]
-* ["last"]
-* ["racecar"]
-* ["deleveled"]
-* [" "]
-* ["godasadog"]
-* [""]
-* ["!.!"]
-* ["abcd efg gfe dcba"]
-* ["poop"]
-* ["121"]
-* ["password12344321drowssap"]
-* ["question?noitseuq"]
-* [".!ororo!."]
-* ["abcbabcbabcbabcbabcbaabcbabcbabcbabcbabcba"]
-* ["no.on"]
-* ["mark is a goober reboog a si kram"]
-* ["succus"]
-* [" clojush hsujolc "]
-* [".?!?."]
-* ["19!91"]
-* ["lastsal"]
+| Type | Data |
+|---|---|
+| Is | "racecar", "deleveled", " ", "godasadog", "", "!.!", "abcd efg gfe dcba", "poop", "121", "password12344321drowssap", "question?noitseuq", ".!ororo!.", "abcbabcbabcbabcbabcbaabcbabcbabcbabcbabcba", "no.on", "mark is a goober reboog a si kram", "succus", " clojush hsujolc ", ".?!?.", "19!91", "lastsal" |
+| Is Not | "race car", "Not a palindrome.", "Potato", "google", "boulder", "abcd", "bB", "ca", "122", "password1234", "question?", ".ororo!", "How about we try a really long string?", "no.", "mark is a goober", "apples", " clojush ", ".?!", "19!", "last" |
 
 ### Error Function:
 
