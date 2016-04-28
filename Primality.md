@@ -14,10 +14,9 @@ Another good source for RANDOM primes, or the 'nth' prime: https://primes.utm.ed
 
 Not knowing exactly what would happen with primality, we modified the test cases and only gave it a random generator.
 
-| Type | Data |
-|---|---|
 | Prime | 1 | 2 | 3 | 5 | 7 | 11 | 13 | 17 | 19 | 23 | 29 | 31 | 37 | 41 | 43 | 47 | 53 | 59 | 61 | 67 | 
 | Not Prime | 4 | 6 | 8 | 9 | 10 | 12 | 14 | 15 | 16 | 18 | 20 | 21 | 22 | 24 | 25 | 26 | 27 | 28 | 10000000 | 69 |
+
 ### Error Function:
 
 The error function we started with is simple. It returns an error of 1 if the actual value differs from the expected value, and it returns an error of 0 if they are the same.
