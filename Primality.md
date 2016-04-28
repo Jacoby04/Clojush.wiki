@@ -1,7 +1,8 @@
 # Primality Problem
 
 [Initial Setup](#first) <br>
-[More Test Cases Setup](#second) 
+[More Test Cases Setup](#second) <br>
+[MORE TEST CASES SETUP](#third)
 
 This problem involves checking to see whether an integer is prime. In practice, we often do this by first checking to see if an integer is even, and then checking the odds by: integer modulo incrementing odd integers. If prime, the integer should have a remainder if divided by any lower integer. 
 
@@ -72,7 +73,7 @@ Same as previous setup.
 
 
 <a name="third"/>
-## More Test Cases Setup (3)
+## MORE TEST CASES SETUP (3)
 
 We are going to try exploring utilizing more test cases for the second attempt (such as very high integers, non-sequential numbers). Now we transition from using 100 test cases to 200, with half of these being prime numbers and the other half not.
 
