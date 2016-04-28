@@ -18,7 +18,7 @@ Not knowing exactly what would happen with primality, we modified the test cases
 | Prime | Not Prime |
 |---|---|
 | 1 | 4 |
-| 2 : 6 |
+| 2 | 6 |
 | 3 | 8 |
 | 5 | 9 |
 | 7 | 10 |
