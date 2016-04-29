@@ -12,6 +12,8 @@
 
 This problem involves checking to see whether a string is a palindrome. We initially just allowed Clojush to use all its string functions to solve this problem, but this seems a little to easy with function such as string reverse and string contains. We are going to try exploring different parameters this time around. First, we'll look at adding in more stacks than it needs (such as integers). Second, we'll look into trying to solve this without the "easy" functions (likely using character operations).
 
+*********************************************************************************************************
+
 <a name="first"/>
 ## Initial Setup (1)
 
@@ -83,7 +85,7 @@ The error function we started with is simple. It returns an error of 1 if the ac
 
 **Program Size**: 5
 
-
+*********************************************************************************************************
 
 <a name="second"/>
 ## With Integer Setup (2)
@@ -155,7 +157,7 @@ Same as previous setup.
 
 **Program Size**: 5
 
-
+*********************************************************************************************************
 
 <a name="third"/>
 ## With Character Setup (3)
@@ -181,7 +183,7 @@ Same as previous setup.
 
 This setup ended up leading to 20 failed runs; none of the attempted programs generated were interesting by any means, so we will not clutter this document with them. Upon looking into it, we realized some operations used in the string stack were also required, but not being used (we needed to include the functions that use strings and characters). 
 
-
+*********************************************************************************************************
 
 <a name="fourth"/>
 ## With Character Setup (reverse) (4)
@@ -208,7 +210,7 @@ Same as previous setup.
 
 The problem of evolving the process of reversing a string with character operations must be too challenging for Clojush to perform. The results of running the Palindrome problem as described here were no different than setup 3. Basically, the simplified function always consists of one or two commands that push a boolean value onto the boolean stack. Since our expected output is a boolean, half the tests will pass; this will be the best Clojush does, so it will survive until we run out of generations. We attempted this 10 times, and each attempt gave the same type of results. Thus, we have no working problem for Palindrome when the reverse process is meant to be done with character operations.
 
-
+*********************************************************************************************************
 
 <a name="fifth"/>
 ## With Character Setup (eq/contains) (5)
@@ -240,7 +242,7 @@ Despite believing that this should be somewhat easier than reversing a string, C
 
 Perhaps more attempts/runs would eventually see Clojush generate a program initially that allows it to get out of the rut of getting stuck on single boolean resultant programs. Alternatively, this may suggest the need for a better error/fitness function. To counter this thought though, both FizzBuzz and Primality did fine with the same fitness function (just looking at boolean success/fail results). This implies that the learning curve that palindrome must overcome to start giving reasonable results and showing progress for the problem might just be too steep; that is, Palindrome has to do A LOT of work, relative to the other problems, just to start getting close to outputting a string again, much less the reversed string. As another thought, FizzBuzz seemed to do well, and it actually output a string, whereas Palindrome outputs a boolean. Perhaps the output itself has a bigger influence on Clojush's evolution than we knew of. As such, another next step should be trying to evolve a program that reverses a string and returns it rather than determining whether a string is a palindrome or not. Regardless, it seems challenging for Clojush to generate a program resembling a task sequence which turns a string into characters, reverses the characters, and then turns those back into a string. 
 
-
+*********************************************************************************************************
 
 # Reverse String
 
@@ -296,6 +298,7 @@ The results were interesting in that all truly successful results used the funct
 
 **Program Size**: 40
 
+*********************************************************************************************************
 
 <a name="eighth"/>
 ## With Empty String Setup (2)
@@ -338,7 +341,7 @@ These are not noticeably different from the previous setup's successful results 
 
 **Notes**: This solution was interesting in that it wasn't actually a solution. It works for shorter strings, but uses a set number of `string_concat` to combine the characters from the parsed input string rather than looping with `exec_y`.
 
-
+*********************************************************************************************************
 
 <a name="ninth"/>
 ## Reverse String (without `exec_y`) (3)
