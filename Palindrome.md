@@ -200,7 +200,7 @@ Same as previous setup.
 * boolean
 * character
 * exec
-* string (without string_reverse)
+* string (without `string_reverse`)
 
 ### Results:
 
@@ -227,7 +227,7 @@ Same as previous setup.
 * boolean
 * character
 * exec
-* string (without string_eq, string_contains)
+* string (without `string_eq`, `string_contains`)
 
 ### Results:
 
@@ -250,7 +250,7 @@ We are giving this problem a spin by reducing palindrome to reverse string. Sinc
 | Strings | "race car", "Not a palindrome.", "Potato", "google", "boulder", "abcd", "bB", "ca", "122", "password1234", "question?", ".ororo!", "How about we try a really long string?", "no.", "reboog a si kram", "apples", " clojush ", ".?!", "19!", "last", "racecar", "a", "be", "but", "cars", "Jacob", "Mark", "Maggie", "zttub", "dumd", "" |
 ### Error Function:
 
-Same as previous setup.
+Same as palindrome setup.
 
 ### Stacks Included:
 
@@ -258,8 +258,74 @@ Same as previous setup.
 * boolean
 * character
 * exec
-* string (without string_eq, string_contains)
+* string (without `string_reverse`)
 
-### Results:
+### Successful Results:
 
-Despite believing that this should be somewhat easier than reversing a string, Clojush still had no luck in generating a solution for this program. Basically, the results were the same for the last two setups. That is, once Clojush found programs that got half the test cases right (by putting a boolean on the boolean stack), it couldn't find anything better and got stuck on those. This has happened for the past 3 setups now. It was pretty clear why this would happen for the third setup (where no string stack operations were included). However, we would've thought that with the ability to make progress toward the solution, other programs would've been generated for setups 4 and 5. 
+The results were interesting in that all truly successful results used the function `exec_y`, which recursively runs forever in these solutions. The overall solutions use `in1` and `string_parse_to_chars` to take the given input and parse each character of the string onto the string stack, essentially backwards. From there, they use `exec_y` combined with `string_concat` to recombine the string in reverse.
+
+### Results (1 - "reverse_1_1.txt"):
+
+**Generations**: 242
+
+**Simplified Program**: (exec_rot (exec_y string_concat) integer_yankdup (in1 string_parse_to_chars))
+
+**Program Size**: 9
+
+### Results (1 - "reverse_1_2.txt"):
+
+**Generations**: 33
+
+**Simplified Program**: (in1 string_parse_to_chars exec_y string_concat)
+
+**Program Size**: 5
+
+### Results (1 - "reverse_1_5.txt"):
+
+**Generations**: 342
+
+**Simplified Program**: (integer_fromchar integer_gt in1 string_rest string_rest string_rest string_swap string_rest string_concat string_rest integer_fromboolean string_rest string_concat string_rest string_rest string_concat string_rest string_swap string_rest string_rest string_concat string_rest string_rest string_rest string_swap string_rest string_rest string_concat string_rest in1 string_parse_to_chars exec_do*count (exec_y (exec_y (exec_y string_concat))))
+
+**Program Size**: 40
+
+### Results (1 - "reverse_2_2.txt"):
+
+**Generations**: 67
+
+**Simplified Program**: (in1 string_parse_to_chars exec_s () (exec_y string_concat) (exec_s integer_gt () in1 string_replace))
+
+**Program Size**: 14
+
+### Results (1 - "reverse_2_4.txt"):
+
+**Generations**: 75
+
+**Simplified Program**: (in1 exec_s string_parse_to_chars exec_shove (exec_dup (string_concat string_concat string_concat string_concat string_concat string_concat string_concat string_concat string_concat) string_concat) exec_swap string_swap in1)
+
+**Program Size**: 21
+
+**Notes**: This solution was interesting in that it wasn't actually a solution. It works for shorter strings, but uses a set number of `string_concat` to combine the characters from the parsed input string rather than looping with `exec_y`.
+
+<a name="eigth"/>
+# Reverse String (without `exec_y`)
+
+We saw in the last setup that `exec_y` is aggressive in recursion, so we wanted to attempt to create a finite running program rather than infinite. To do this, we still use the exec stack, but remove the function `exec_y`.
+
+### Inputs (Test Cases):
+
+Same as previous setup.
+
+### Error Function:
+
+Same as previous setup.
+
+### Stacks Included:
+
+* integer
+* boolean
+* character
+* exec (without `exec_y`)
+* string (without `string_reverse`)
+
+### Successful Results:
+
