@@ -245,7 +245,7 @@ Perhaps more attempts/runs would eventually see Clojush generate a program initi
 # Reverse String
 
 <a name="seventh"/>
-## Initial Setup
+## Initial Setup (1)
 We are giving this problem a spin by reducing palindrome to reverse string. Since we saw that `reverse_string` was needed to solve palindrome, we want to attempt to evolve reverse string rather than palindrome. We do this because this will make it so Clojush cannot "cheat" by simply using a function that gives a single boolean to the boolean stack and calling it good (the expected output becomes a string rather than a boolean). 
 
 For the initial setup, we do not include "" (empty string) in the test cases because we weren't sure initially how Push would handle the empty string.
@@ -298,7 +298,7 @@ The results were interesting in that all truly successful results used the funct
 
 
 <a name="eighth"/>
-## With Empty String Setup
+## With Empty String Setup (2)
 
 For the second setup, the only thing we change is adding the empty string as a test case.
 
@@ -341,7 +341,7 @@ These are not noticeably different from the previous setup's successful results 
 
 
 <a name="ninth"/>
-### Reverse String (without `exec_y`)
+## Reverse String (without `exec_y`) (3)
 
 We saw in the last setup that `exec_y` is aggressive in recursion, so we wanted to attempt to create a finite running program rather than infinite. To do this, we still use the exec stack, but remove the function `exec_y`.
 
