@@ -43,7 +43,7 @@ Also included is a function that randomly generates integers between 0 and 99 in
 
 **Generations**: 250
 
-**Simplified Program**: (5 16 string_emptystring in1 string_yankdup 15 string_stackdepth in1 "Fizz" integer_swap 16 15 string_stackdepth in1 "Fizz" integer_rot boolean_rot integer_mod boolean_yankdup string_eq string_eq exec_yank string_replacefirst exec_do\*range ("Buzz" string_replacefirst "Fizz") "FizzBuzz" integer_eq 15 string_yank integer_fromboolean 3 integer_dec exec_while boolean_stackdepth 16 string_stackdepth integer_rot in1 exec_while boolean_frominteger string_frominteger)
+**Simplified Program**: `(5 16 string_emptystring in1 string_yankdup 15 string_stackdepth in1 "Fizz" integer_swap 16 15 string_stackdepth in1 "Fizz" integer_rot boolean_rot integer_mod boolean_yankdup string_eq string_eq exec_yank string_replacefirst exec_do*range ("Buzz" string_replacefirst "Fizz") "FizzBuzz" integer_eq 15 string_yank integer_fromboolean 3 integer_dec exec_while boolean_stackdepth 16 string_stackdepth integer_rot in1 exec_while boolean_frominteger string_frominteger)`
 
 **Program Size**: 45
 
@@ -53,7 +53,7 @@ Also included is a function that randomly generates integers between 0 and 99 in
 
 **Generations**: 247
 
-**Simplified Program**: (in1 in1 integer_mult 15 integer_mod exec_shove ("Buzz" in1 integer_eq exec_if () string_contains "FizzBuzz" "Fizz") integer_flush exec_stackdepth "Fizz" integer_gte exec_yank integer_max integer_min string_replace string_replace in1 string_replace string_frominteger)
+**Simplified Program**: `(in1 in1 integer_mult 15 integer_mod exec_shove ("Buzz" in1 integer_eq exec_if () string_contains "FizzBuzz" "Fizz") integer_flush exec_stackdepth "Fizz" integer_gte exec_yank integer_max integer_min string_replace string_replace in1 string_replace string_frominteger)`
 
 **Program Size**: 28
 
@@ -63,7 +63,7 @@ Also included is a function that randomly generates integers between 0 and 99 in
 
 **Generations**: 1001 (Max)
 
-**Final Partially Simplified (Incorrect) Program**: (in1 in1 integer_mult 15 integer_mod exec_shove ("Buzz" in1 integer_eq exec_if () string_contains "FizzBuzz" "Fizz") integer_flush exec_stackdepth "Fizz" integer_gte exec_yank integer_max integer_min string_replace string_replace in1 string_replace string_frominteger)
+**Final Partially Simplified (Incorrect) Program**: `(in1 in1 integer_mult 15 integer_mod exec_shove ("Buzz" in1 integer_eq exec_if () string_contains "FizzBuzz" "Fizz") integer_flush exec_stackdepth "Fizz" integer_gte exec_yank integer_max integer_min string_replace string_replace in1 string_replace string_frominteger)`
 
 **Program Size**: 60 
 
@@ -77,7 +77,7 @@ Also included is a function that randomly generates integers between 0 and 99 in
 
 **Generations**: 425
 
-**Simplified Program**: (exec_stackdepth in1 in1 in1 string_frominteger integer_mult integer_swap integer_yankdup integer_add 15 string_dup "Fizz" string_rot string_dup "Buzz" "Fizz" integer_mod string_rot exec_stackdepth exec_stackdepth string_yankdup "Fizz" "Buzz" exec_stackdepth string_yankdup string_yankdup exec_s "Fizz" boolean_yankdup ("FizzBuzz" string_rot) string_yank)
+**Simplified Program**: `(exec_stackdepth in1 in1 in1 string_frominteger integer_mult integer_swap integer_yankdup integer_add 15 string_dup "Fizz" string_rot string_dup "Buzz" "Fizz" integer_mod string_rot exec_stackdepth exec_stackdepth string_yankdup "Fizz" "Buzz" exec_stackdepth string_yankdup string_yankdup exec_s "Fizz" boolean_yankdup ("FizzBuzz" string_rot) string_yank)`
 
 **Program Size**: 34
 
@@ -87,7 +87,7 @@ Also included is a function that randomly generates integers between 0 and 99 in
 
 **Generations**: 1001 (Max)
 
-**Final Partially Simplified (Incorrect) Program**: (string_stackdepth string_emptystring integer_lte integer_empty exec_stackdepth "Fizz" exec_y (in1 in1 string_rot integer_pop "Fizz" exec_y (in1 exec_do\*times (exec_do\*while (3) exec_dup (integer_gt exec_yank integer_shove in1 boolean_eq integer_div exec_yank integer_eq string_replacefirst boolean_not in1 "Buzz" string_emptystring 12 string_yank string_yankdup exec_yank boolean_not integer_fromstring in1 "Buzz" "Buzz" string_replace string_replacefirst exec_yank string_stackdepth exec_yank boolean_and in1 "Buzz" string_emptystring string_frominteger)))))
+**Final Partially Simplified (Incorrect) Program**: `(string_stackdepth string_emptystring integer_lte integer_empty exec_stackdepth "Fizz" exec_y (in1 in1 string_rot integer_pop "Fizz" exec_y (in1 exec_do*times (exec_do*while (3) exec_dup (integer_gt exec_yank integer_shove in1 boolean_eq integer_div exec_yank integer_eq string_replacefirst boolean_not in1 "Buzz" string_emptystring 12 string_yank string_yankdup exec_yank boolean_not integer_fromstring in1 "Buzz" "Buzz" string_replace string_replacefirst exec_yank string_stackdepth exec_yank boolean_and in1 "Buzz" string_emptystring string_frominteger)))))`
 
 **Program Size**: 56 
 
@@ -101,7 +101,7 @@ Also included is a function that randomly generates integers between 0 and 99 in
 
 **Generations**: 1001 (Max)
 
-**Final Partially Simplified (Incorrect) Program**: ("Buzz" string_split exec_if (in1 in1 string_empty in1 boolean_or exec_shove () exec_shove () exec_yankdup boolean_invert_first_then_and) (string_dup) exec_yank integer_add in1 exec_yankdup "FizzBuzz" in1 exec_do\*range () exec_yank exec_empty string_swap exec_shove () string_length exec_shove () in1 exec_stackdepth integer_div exec_yank integer_dup boolean_invert_second_then_and in1 exec_do\*range () string_frominteger "Buzz" boolean_stackdepth 6 boolean_stackdepth boolean_swap in1 5 exec_shove () exec_yank in1 "Fizz" exec_do\*times string_rot)
+**Final Partially Simplified (Incorrect) Program**: `("Buzz" string_split exec_if (in1 in1 string_empty in1 boolean_or exec_shove () exec_shove () exec_yankdup boolean_invert_first_then_and) (string_dup) exec_yank integer_add in1 exec_yankdup "FizzBuzz" in1 exec_do*range () exec_yank exec_empty string_swap exec_shove () string_length exec_shove () in1 exec_stackdepth integer_div exec_yank integer_dup boolean_invert_second_then_and in1 exec_do*range () string_frominteger "Buzz" boolean_stackdepth 6 boolean_stackdepth boolean_swap in1 5 exec_shove () exec_yank in1 "Fizz" exec_do*times string_rot)`
 
 **Program Size**: 59
 
@@ -115,7 +115,7 @@ Also included is a function that randomly generates integers between 0 and 99 in
 
 **Generations**: 1001 (Max)
 
-**Final Partially Simplified (Incorrect) Program**: (integer_flush "Buzz" integer_gt integer_shove boolean_empty "FizzBuzz" "Buzz" 19 18 integer_stackdepth in1 exec_yankdup integer_inc 18 string_split in1 exec_yankdup exec_do\*times (integer_flush) integer_div "Fizz" 3 integer_pop string_contains boolean_stackdepth boolean_dup "Fizz" string_yank integer_flush "Fizz" exec_do\*range (in1 integer_rot exec_do\*while (exec_yankdup) exec_do\*times (integer_fromstring integer_flush) exec_do\*times (exec_yank) boolean_rot in1 integer_swap string_frominteger exec_do\*range (boolean_shove)))
+**Final Partially Simplified (Incorrect) Program**: `(integer_flush "Buzz" integer_gt integer_shove boolean_empty "FizzBuzz" "Buzz" 19 18 integer_stackdepth in1 exec_yankdup integer_inc 18 string_split in1 exec_yankdup exec_do*times (integer_flush) integer_div "Fizz" 3 integer_pop string_contains boolean_stackdepth boolean_dup "Fizz" string_yank integer_flush "Fizz" exec_do*range (in1 integer_rot exec_do*while (exec_yankdup) exec_do*times (integer_fromstring integer_flush) exec_do*times (exec_yank) boolean_rot in1 integer_swap string_frominteger exec_do*range (boolean_shove)))`
 
 **Program Size**: 53
 
@@ -129,7 +129,7 @@ Also included is a function that randomly generates integers between 0 and 99 in
 
 **Generations**: 551
 
-**Simplified Program**: (in1 in1 in1 in1 exec_eq integer_fromboolean in1 in1 in1 "Buzz" exec_yank "FizzBuzz" exec_yank string_yank string_length integer_mod string_yankdup integer_fromboolean exec_dup (exec_yank exec_s (integer_yank integer_mult 15 string_dup) () (exec_dup (in1 exec_yank integer_empty "Fizz" in1 string_frominteger))))
+**Simplified Program**: `(in1 in1 in1 in1 exec_eq integer_fromboolean in1 in1 in1 "Buzz" exec_yank "FizzBuzz" exec_yank string_yank string_length integer_mod string_yankdup integer_fromboolean exec_dup (exec_yank exec_s (integer_yank integer_mult 15 string_dup) () (exec_dup (in1 exec_yank integer_empty "Fizz" in1 string_frominteger))))`
 
 **Program Size**: 38
 
@@ -139,7 +139,7 @@ Also included is a function that randomly generates integers between 0 and 99 in
 
 **Generations**: 613
 
-**Simplified Program**: (in1 string_frominteger "Buzz" 5 string_yankdup in1 84 in1 2 integer_inc integer_mod integer_mod string_yankdup in1 4 integer_inc integer_mod integer_mod string_yank "Buzz" "FizzBuzz" exec_do\*range () string_emptystring string_replace "Fizz" 3 integer_mod string_yankdup)
+**Simplified Program**: `(in1 string_frominteger "Buzz" 5 string_yankdup in1 84 in1 2 integer_inc integer_mod integer_mod string_yankdup in1 4 integer_inc integer_mod integer_mod string_yank "Buzz" "FizzBuzz" exec_do*range () string_emptystring string_replace "Fizz" 3 integer_mod string_yankdup)`
 
 **Program Size**: 30
 
@@ -149,7 +149,7 @@ Also included is a function that randomly generates integers between 0 and 99 in
 
 **Generations**: 1001 (Max)
 
-**Final Partially Simplified (Incorrect) Program**: (5 exec_do\*range in1 in1 exec_stackdepth exec_yankdup integer_mod in1 string_fromboolean in1 integer_mult string_split 15 integer_mod 5 integer_yankdup in1 in1 string_contains integer_gt "Fizz" integer_rot in1 "Buzz" string_frominteger integer_shove exec_do\*count (boolean_and string_yank integer_yankdup))
+**Final Partially Simplified (Incorrect) Program**: `(5 exec_do*range in1 in1 exec_stackdepth exec_yankdup integer_mod in1 string_fromboolean in1 integer_mult string_split 15 integer_mod 5 integer_yankdup in1 in1 string_contains integer_gt "Fizz" integer_rot in1 "Buzz" string_frominteger integer_shove exec_do*count (boolean_and string_yank integer_yankdup))`
 
 **Program Size**: 51
 
@@ -188,7 +188,7 @@ Same as the previous setup.
 
 **Generations**: 776
 
-**Simplified Program**: (in1 in1 integer_mult string_concat integer_empty exec_stackdepth integer_mod integer_yank exec_stackdepth "Buzz" boolean_yank integer_mod integer_empty "Fizz" integer_gte "Fizz" "Buzz" exec_rot (integer_mod integer_empty "Fizz" integer_gte string_rot "Au>z") (exec_rot (integer_mod exec_stackdepth exec_do\*range (in1 string_frominteger) "NiNz" "Fizz" integer_dup "Buzz" boolean_pop integer_eq boolean_empty string_concat "Fizz" string_reverse string_yankdup integer_dec) () ()) ())
+**Simplified Program**: `(in1 in1 integer_mult string_concat integer_empty exec_stackdepth integer_mod integer_yank exec_stackdepth "Buzz" boolean_yank integer_mod integer_empty "Fizz" integer_gte "Fizz" "Buzz" exec_rot (integer_mod integer_empty "Fizz" integer_gte string_rot "Au>z") (exec_rot (integer_mod exec_stackdepth exec_do*range (in1 string_frominteger) "NiNz" "Fizz" integer_dup "Buzz" boolean_pop integer_eq boolean_empty string_concat "Fizz" string_reverse string_yankdup integer_dec) () ()) ())`
 
 **Program Size**: 50
 
@@ -198,7 +198,7 @@ Same as the previous setup.
 
 **Generations**: 1001 (Max)
 
-**Final Partially Simplified (Incorrect) Program**: (in1 string_stackdepth in1 string_frominteger "Fizz" string_frominteger in1 5 string_emptystring integer_mod string_length in1 3 integer_mod exec_do\*while (integer_mod "Buzz" string_yankdup in1 integer_mult exec_yankdup string_rot) integer_swap integer_mod string_length in1 string_frominteger integer_min boolean_eq string_replacefirst integer_lte boolean_rot "Fizz" boolean_or "Fizz" exec_yankdup integer_fromstring string_length)
+**Final Partially Simplified (Incorrect) Program**: `(in1 string_stackdepth in1 string_frominteger "Fizz" string_frominteger in1 5 string_emptystring integer_mod string_length in1 3 integer_mod exec_do*while (integer_mod "Buzz" string_yankdup in1 integer_mult exec_yankdup string_rot) integer_swap integer_mod string_length in1 string_frominteger integer_min boolean_eq string_replacefirst integer_lte boolean_rot "Fizz" boolean_or "Fizz" exec_yankdup integer_fromstring string_length)`
 
 **Program Size**: 45
 
@@ -212,7 +212,7 @@ Same as the previous setup.
 
 **Generations**: 1001 (Max)
 
-**Final Partially Simplified (Incorrect) Program**: (string_rest boolean_flush "Buzz" string_yank integer_lt in1 in1 in1 3 string_flush integer_mod in1 boolean_stackdepth in1 boolean_stackdepth exec_pop boolean_or string_empty string_flush integer_shove string_split string_empty string_frominteger integer_pop boolean_stackdepth string_frominteger 5 integer_mod exec_while ("Buzz" exec_noop exec_yank exec_if () (exec_y (boolean_shove string_butlast exec_yank exec_if () (integer_gt in1 string_frominteger exec_y (integer_yankdup in1 string_frominteger in1 "Fizz" string_yankdup))))))
+**Final Partially Simplified (Incorrect) Program**: `(string_rest boolean_flush "Buzz" string_yank integer_lt in1 in1 in1 3 string_flush integer_mod in1 boolean_stackdepth in1 boolean_stackdepth exec_pop boolean_or string_empty string_flush integer_shove string_split string_empty string_frominteger integer_pop boolean_stackdepth string_frominteger 5 integer_mod exec_while ("Buzz" exec_noop exec_yank exec_if () (exec_y (boolean_shove string_butlast exec_yank exec_if () (integer_gt in1 string_frominteger exec_y (integer_yankdup in1 string_frominteger in1 "Fizz" string_yankdup))))))`
 
 **Program Size**: 58
 
@@ -226,7 +226,7 @@ Same as the previous setup.
 
 **Generations**: 1001 (Max)
 
-**Final Partially Simplified (Incorrect) Program**: (boolean_rot string_stackdepth integer_dup in1 string_frominteger exec_do\*while (integer_lte exec_s (in1) (integer_add) (exec_yankdup exec_yankdup boolean_eq exec_yankdup exec_s () (integer_max boolean_eq string_butlast) (exec_dup ("Fizz" "Buzz" string_concat integer_div exec_empty integer_dec)) string_dup "Buzz" in1) exec_rot (exec_noop string_frominteger in1 "Fizz" integer_flush exec_s () in1 (string_frominteger () integer_gte boolean_swap exec_while (integer_inc exec_flush))) () ()))
+**Final Partially Simplified (Incorrect) Program**: `(boolean_rot string_stackdepth integer_dup in1 string_frominteger exec_do*while (integer_lte exec_s (in1) (integer_add) (exec_yankdup exec_yankdup boolean_eq exec_yankdup exec_s () (integer_max boolean_eq string_butlast) (exec_dup ("Fizz" "Buzz" string_concat integer_div exec_empty integer_dec)) string_dup "Buzz" in1) exec_rot (exec_noop string_frominteger in1 "Fizz" integer_flush exec_s () in1 (string_frominteger () integer_gte boolean_swap exec_while (integer_inc exec_flush))) () ()))`
 
 **Program Size**: 61
 
@@ -240,7 +240,7 @@ Same as the previous setup.
 
 **Generations**: 1001 (Max)
 
-**Final Partially Simplified (Incorrect) Program**: (integer_eq exec_dup (exec_do\*while (exec_yankdup boolean_shove boolean_invert_second_then_and string_flush integer_yankdup integer_min integer_gte exec_do\*while (string_split exec_do\*while (string_yank integer_lt exec_do\*while (in1 in1 "Fizz" exec_if (exec_yank integer_rot string_frominteger integer_gt integer_empty integer_lte string_shove) (integer_pop) "Buzz") string_concat "Fizz" exec_s (boolean_invert_first_then_and boolean_flush string_frominteger boolean_swap integer_empty string_split string_shove) (boolean_rot) (integer_dec) string_shove string_eq boolean_swap boolean_xor string_pop 3 boolean_swap) boolean_empty))))
+**Final Partially Simplified (Incorrect) Program**: `(integer_eq exec_dup (exec_do*while (exec_yankdup boolean_shove boolean_invert_second_then_and string_flush integer_yankdup integer_min integer_gte exec_do*while (string_split exec_do*while (string_yank integer_lt exec_do*while (in1 in1 "Fizz" exec_if (exec_yank integer_rot string_frominteger integer_gt integer_empty integer_lte string_shove) (integer_pop) "Buzz") string_concat "Fizz" exec_s (boolean_invert_first_then_and boolean_flush string_frominteger boolean_swap integer_empty string_split string_shove) (boolean_rot) (integer_dec) string_shove string_eq boolean_swap boolean_xor string_pop 3 boolean_swap) boolean_empty))))`
 
 **Program Size**: 60
 
@@ -279,7 +279,7 @@ Also included is a function that randomly generates integers between 0 and 99 in
 
 **Generations**: 1001 (Max)
 
-**Final Partially Simplified (Incorrect) Program**: (string_rot in1 integer_dup string_frominteger string_substring string_replace integer_dup exec_rot (string_frominteger 28 in1 string_frominteger integer_div) ("Fizz" integer_sub exec_shove () boolean_empty boolean_not) ("Fizz" string_rot string_empty) string_swap "Buzz" integer_inc "Fizz" boolean_stackdepth integer_empty "Buzz" boolean_frominteger boolean_stackdepth boolean_not integer_min integer_shove exec_empty exec_empty exec_k (8 string_concat exec_dup (in1 string_swap exec_yankdup string_shove string_rot exec_when () string_stackdepth)) ())
+**Final Partially Simplified (Incorrect) Program**: `(string_rot in1 integer_dup string_frominteger string_substring string_replace integer_dup exec_rot (string_frominteger 28 in1 string_frominteger integer_div) ("Fizz" integer_sub exec_shove () boolean_empty boolean_not) ("Fizz" string_rot string_empty) string_swap "Buzz" integer_inc "Fizz" boolean_stackdepth integer_empty "Buzz" boolean_frominteger boolean_stackdepth boolean_not integer_min integer_shove exec_empty exec_empty exec_k (8 string_concat exec_dup (in1 string_swap exec_yankdup string_shove string_rot exec_when () string_stackdepth)) ())`
 
 **Program Size**: 55
 
@@ -293,7 +293,7 @@ Also included is a function that randomly generates integers between 0 and 99 in
 
 **Generations**: 1001 (Max)
 
-**Final Partially Simplified (Incorrect) Program**: (exec_yank integer_stackdepth string_dup integer_stackdepth boolean_stackdepth integer_stackdepth string_swap exec_stackdepth boolean_and exec_stackdepth string_split in1 string_empty string_parse_to_chars "Fizz" string_stackdepth integer_dup integer_swap exec_do\*times ("Buzz" string_concat in1 in1 string_take) string_frominteger integer_empty exec_do\*range (exec_dup (integer_empty exec_yankdup integer_pop string_shove "Fizz" boolean_stackdepth string_yankdup exec_eq integer_pop string_rot integer_max boolean_xor) integer_lt string_yankdup integer_sub "Buzz" exec_do\*times ("Buzz" in1 string_frominteger 46)))
+**Final Partially Simplified (Incorrect) Program**: `(exec_yank integer_stackdepth string_dup integer_stackdepth boolean_stackdepth integer_stackdepth string_swap exec_stackdepth boolean_and exec_stackdepth string_split in1 string_empty string_parse_to_chars "Fizz" string_stackdepth integer_dup integer_swap exec_do*times ("Buzz" string_concat in1 in1 string_take) string_frominteger integer_empty exec_do*range (exec_dup (integer_empty exec_yankdup integer_pop string_shove "Fizz" boolean_stackdepth string_yankdup exec_eq integer_pop string_rot integer_max boolean_xor) integer_lt string_yankdup integer_sub "Buzz" exec_do*times ("Buzz" in1 string_frominteger 46)))`
 
 **Program Size**: 54
 
@@ -307,7 +307,7 @@ Also included is a function that randomly generates integers between 0 and 99 in
 
 **Generations**: 849
 
-**Simplified Program**: (integer_fromboolean in1 boolean_stackdepth boolean_or in1 integer_stackdepth integer_mod in1 string_empty in1 string_empty string_frominteger integer_dup integer_stackdepth integer_mod exec_do\*times () boolean_frominteger exec_shove (exec_rot ("Fizz" 14) boolean_stackdepth (boolean_frominteger) boolean_yankdup "Fizz" "Buzz") integer_eq integer_yankdup "Fizz" exec_do\*while ("Buzz" exec_when ((string_concat integer_inc exec_do\*times string_replacefirst))))
+**Simplified Program**: `(integer_fromboolean in1 boolean_stackdepth boolean_or in1 integer_stackdepth integer_mod in1 string_empty in1 string_empty string_frominteger integer_dup integer_stackdepth integer_mod exec_do*times () boolean_frominteger exec_shove (exec_rot ("Fizz" 14) boolean_stackdepth (boolean_frominteger) boolean_yankdup "Fizz" "Buzz") integer_eq integer_yankdup "Fizz" exec_do*while ("Buzz" exec_when ((string_concat integer_inc exec_do*times string_replacefirst))))`
 
 **Program Size**: 44
 
@@ -317,7 +317,7 @@ Also included is a function that randomly generates integers between 0 and 99 in
 
 **Generations**: 1001 (Max)
 
-**Final Partially Simplified (Incorrect) Program**: (in1 integer_lt in1 integer_gte exec_stackdepth in1 exec_yank exec_yankdup integer_dec in1 exec_stackdepth boolean_dup integer_mod integer_fromstring exec_pop () in1 exec_stackdepth string_emptystring integer_mod integer_rot exec_yank integer_shove string_length integer_mult string_yank exec_do\*count ("Fizz" integer_stackdepth) "Buzz" string_concat exec_yankdup in1 integer_dup boolean_frominteger string_frominteger string_stackdepth boolean_yankdup)
+**Final Partially Simplified (Incorrect) Program**: `(in1 integer_lt in1 integer_gte exec_stackdepth in1 exec_yank exec_yankdup integer_dec in1 exec_stackdepth boolean_dup integer_mod integer_fromstring exec_pop () in1 exec_stackdepth string_emptystring integer_mod integer_rot exec_yank integer_shove string_length integer_mult string_yank exec_do*count ("Fizz" integer_stackdepth) "Buzz" string_concat exec_yankdup in1 integer_dup boolean_frominteger string_frominteger string_stackdepth boolean_yankdup)`
 
 **Program Size**: 42
 
@@ -331,7 +331,7 @@ Also included is a function that randomly generates integers between 0 and 99 in
 
 **Generations**: 1001 (Max)
 
-**Final Partially Simplified (Incorrect) Program**: (exec_do\*while (exec_do\*while (string_split exec_do\*while (integer_fromboolean integer_stackdepth in1 string_flush string_frominteger string_eq in1 integer_dup exec_yankdup) integer_lte "Buzz" exec_yankdup integer_add integer_mod integer_add boolean_dup integer_mod "Fizz" boolean_empty integer_eq "Buzz" boolean_frominteger string_concat exec_do\*count (exec_dup (string_split) integer_gt boolean_not) in1 integer_sub exec_empty string_contains integer_yank "Buzz" integer_mod exec_do\*range (integer_mod "Fizz" integer_fromboolean boolean_shove exec_do\*count (string_shove)))))
+**Final Partially Simplified (Incorrect) Program**: `(exec_do*while (exec_do*while (string_split exec_do*while (integer_fromboolean integer_stackdepth in1 string_flush string_frominteger string_eq in1 integer_dup exec_yankdup) integer_lte "Buzz" exec_yankdup integer_add integer_mod integer_add boolean_dup integer_mod "Fizz" boolean_empty integer_eq "Buzz" boolean_frominteger string_concat exec_do*count (exec_dup (string_split) integer_gt boolean_not) in1 integer_sub exec_empty string_contains integer_yank "Buzz" integer_mod exec_do*range (integer_mod "Fizz" integer_fromboolean boolean_shove exec_do*count (string_shove)))))~
 
 **Program Size**: 54
 
