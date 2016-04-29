@@ -2,7 +2,7 @@
 
 [Initial Setup](#first) <br>
 [More Test Cases Setup (100)](#second) <br>
-[MORE TEST CASES SETUP (200)](#third) <br>
+[Even More Test Cases Setup (200)](#third) <br>
 [Integer Return](#fourth)
 
 This problem involves checking to see whether an integer is prime. In practice, we often do this by first checking to see if an integer is even, and then checking the odds by: integer modulo incrementing odd integers. If prime, the integer should have a remainder if divided by any lower integer. 
@@ -42,10 +42,8 @@ Constants: Random generator between 0 and 100
 
 After the initial attempt, all of our ten runs "succeeded". However, we found that some solutions were not solutions at all and that our test cases were memorized rather. Other solutions only worked because Clojush only runs a certain number of instructions for each generated program before finishing, but the generated programs would fail if given time to finish. After inspecting all the programs that "succeeded" for the first setup, it turned out that none truly solved the problem. They either fail for numbers outside the test cases, failed if given enough time to run all instructions, fail due to going into infinite loops, or some combination of these.
 
-
-
 <a name="second"/>
-## More Test Cases Setup (2)
+## More Test Cases Setup (100)
 
 We are going to try exploring utilizing more test cases for the second attempt (such as very high integers, non-sequential numbers). We are going to do this because we believe the first setup was leading to some learning about prime numbers. Since all the results for the first setup runs completed in relatively short numbers of generations, it should be able to handle more test cases, which might provide enough knowledge to successfully evolve a solution to the primality problem.
 
@@ -85,7 +83,7 @@ This time, we had 5 out of our ten runs tell us that they were "successful". Unf
 
 
 <a name="third"/>
-## MORE TEST CASES SETUP (3)
+## Even More Test Cases Setup (200)
 
 We are going to try exploring utilizing EVEN MORE test cases for the third attempt. Now we transition from using 100 test cases to 200, with half of these being prime numbers and the other half not. This time, we want to make sure we have enough odd composite numbers such that Clojush can better learn to distinguish between odd composite numbers ans prime numbers.
 
