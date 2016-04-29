@@ -14,7 +14,7 @@ Another good source for RANDOM primes, or the 'nth' prime: https://primes.utm.ed
 ****************************************************************************************************
 
 <a name="first"/>
-## Initial Setup (1)
+## Initial Setup
 
 Not knowing exactly what would happen with primality, we modified the test cases and only gave it a random generator.
 
