@@ -6,7 +6,9 @@
 [With Character Setup (reverse)](#fourth) <br>
 [With Character Setup (eq/contains)](#fifth) <br>
 [Final Thoughts of Palindrome](#sixth) <br>
-[Reverse String](#seventh)
+[Reverse String (w/o "")](#seventh) <br>
+[Reverse String (w/ "")](#eighth) <br>
+[Reverse String (w/o exec_y)](#ninth)
 
 This problem involves checking to see whether a string is a palindrome. We initially just allowed Clojush to use all its string functions to solve this problem, but this seems a little to easy with function such as string reverse and string contains. We are going to try exploring different parameters this time around. First, we'll look at adding in more stacks than it needs (such as integers). Second, we'll look into trying to solve this without the "easy" functions (likely using character operations).
 
@@ -238,16 +240,22 @@ Despite believing that this should be somewhat easier than reversing a string, C
 
 Perhaps more attempts/runs would eventually see Clojush generate a program initially that allows it to get out of the rut of getting stuck on single boolean resultant programs. Alternatively, this may suggest the need for a better error/fitness function. To counter this thought though, both FizzBuzz and Primality did fine with the same fitness function (just looking at boolean success/fail results). This implies that the learning curve that palindrome must overcome to start giving reasonable results and showing progress for the problem might just be too steep; that is, Palindrome has to do A LOT of work, relative to the other problems, just to start getting close to outputting a string again, much less the reversed string. As another thought, FizzBuzz seemed to do well, and it actually output a string, whereas Palindrome outputs a boolean. Perhaps the output itself has a bigger influence on Clojush's evolution than we knew of. As such, another next step should be trying to evolve a program that reverses a string and returns it rather than determining whether a string is a palindrome or not. Regardless, it seems challenging for Clojush to generate a program resembling a task sequence which turns a string into characters, reverses the characters, and then turns those back into a string. 
 
-<a name="seventh"/>
+
+
 # Reverse String
 
-We are giving this problem a spin by reducing palindrome to reverse string. Since we saw that `reverse_string` was needed to solve palindrome, we want to attempt to evolve reverse string rather than palindrome. 
+<a name="seventh"/>
+## Initial Setup
+We are giving this problem a spin by reducing palindrome to reverse string. Since we saw that `reverse_string` was needed to solve palindrome, we want to attempt to evolve reverse string rather than palindrome. We do this because this will make it so Clojush cannot "cheat" by simply using a function that gives a single boolean to the boolean stack and calling it good (the expected output becomes a string rather than a boolean). 
+
+For the initial setup, we do not include "" (empty string) in the test cases because we weren't sure initially how Push would handle the empty string.
 
 ### Inputs (Test Cases):
 
 | Type | Data |
 |---|---|
-| Strings | "race car", "Not a palindrome.", "Potato", "google", "boulder", "abcd", "bB", "ca", "122", "password1234", "question?", ".ororo!", "How about we try a really long string?", "no.", "reboog a si kram", "apples", " clojush ", ".?!", "19!", "last", "racecar", "a", "be", "but", "cars", "Jacob", "Mark", "Maggie", "zttub", "dumd", "" |
+| Strings | "race car", "Not a palindrome.", "Potato", "google", "boulder", "abcd", "bB", "ca", "122", "password1234", "question?", ".ororo!", "How about we try a really long string?", "no.", "reboog a si kram", "apples", " clojush ", ".?!", "19!", "last", "racecar", "a", "be", "but", "cars", "Jacob", "Mark", "Maggie", "zttub", "dumd" |
+
 ### Error Function:
 
 Same as palindrome setup.
@@ -272,7 +280,7 @@ The results were interesting in that all truly successful results used the funct
 
 **Program Size**: 9
 
-### Results (1 - "reverse_1_2.txt"):
+### Results (2 - "reverse_1_2.txt"):
 
 **Generations**: 33
 
@@ -280,13 +288,37 @@ The results were interesting in that all truly successful results used the funct
 
 **Program Size**: 5
 
-### Results (1 - "reverse_1_5.txt"):
+### Results (3 - "reverse_1_5.txt"):
 
 **Generations**: 342
 
 **Simplified Program**: (integer_fromchar integer_gt in1 string_rest string_rest string_rest string_swap string_rest string_concat string_rest integer_fromboolean string_rest string_concat string_rest string_rest string_concat string_rest string_swap string_rest string_rest string_concat string_rest string_rest string_rest string_swap string_rest string_rest string_concat string_rest in1 string_parse_to_chars exec_do*count (exec_y (exec_y (exec_y string_concat))))
 
 **Program Size**: 40
+
+
+<a name="eighth"/>
+## With Empty String Setup
+
+For the second setup, the only thing we change is adding the empty string as a test case.
+
+### Inputs (Test Cases):
+
+| Type | Data |
+|---|---|
+| Strings | "race car", "Not a palindrome.", "Potato", "google", "boulder", "abcd", "bB", "ca", "122", "password1234", "question?", ".ororo!", "How about we try a really long string?", "no.", "reboog a si kram", "apples", " clojush ", ".?!", "19!", "last", "racecar", "a", "be", "but", "cars", "Jacob", "Mark", "Maggie", "zttub", "dumd", "" |
+
+### Error Function:
+
+Same as previous setup.
+
+### Stacks Included:
+
+Same as previous setup.
+
+### Successful Results:
+
+These are not noticeably different from the previous setup's successful results (see note below for exception). Thus, it seems Clojush and Push handled the empty string gracefully.
 
 ### Results (1 - "reverse_2_2.txt"):
 
@@ -296,7 +328,7 @@ The results were interesting in that all truly successful results used the funct
 
 **Program Size**: 14
 
-### Results (1 - "reverse_2_4.txt"):
+### Results (2 - "reverse_2_4.txt"):
 
 **Generations**: 75
 
@@ -306,8 +338,10 @@ The results were interesting in that all truly successful results used the funct
 
 **Notes**: This solution was interesting in that it wasn't actually a solution. It works for shorter strings, but uses a set number of `string_concat` to combine the characters from the parsed input string rather than looping with `exec_y`.
 
-<a name="eigth"/>
-# Reverse String (without `exec_y`)
+
+
+<a name="ninth"/>
+### Reverse String (without `exec_y`)
 
 We saw in the last setup that `exec_y` is aggressive in recursion, so we wanted to attempt to create a finite running program rather than infinite. To do this, we still use the exec stack, but remove the function `exec_y`.
 
