@@ -77,7 +77,7 @@ This time, we had 5 out of our ten runs tell us that they were "successful". Unf
 
 **Generations**: 156
 
-**Simplified Program**: (in1 integer_dec integer_dec integer_dec boolean_empty exec_yankdup integer_dec integer_dec in1 integer_dec integer_dec integer_dec integer_dec boolean_empty exec_yankdup integer_dec in1 integer_dec integer_dec in1 integer_dec integer_dec boolean_empty in1 integer_dec in1 integer_add in1 in1 integer_dup integer_dec in1 integer_mult boolean_empty boolean_and boolean_dup exec_yank boolean_and in1 boolean_eq exec_stackdepth integer_yank exec_stackdepth integer_mod boolean_rot integer_dec integer_mod exec_stackdepth integer_gte boolean_yank)
+**Simplified Program**: `(in1 integer_dec integer_dec integer_dec boolean_empty exec_yankdup integer_dec integer_dec in1 integer_dec integer_dec integer_dec integer_dec boolean_empty exec_yankdup integer_dec in1 integer_dec integer_dec in1 integer_dec integer_dec boolean_empty in1 integer_dec in1 integer_add in1 in1 integer_dup integer_dec in1 integer_mult boolean_empty boolean_and boolean_dup exec_yank boolean_and in1 boolean_eq exec_stackdepth integer_yank exec_stackdepth integer_mod boolean_rot integer_dec integer_mod exec_stackdepth integer_gte boolean_yank)`
 
 **Program Size**: 51
 
