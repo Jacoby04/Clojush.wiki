@@ -47,7 +47,7 @@ The error function we started with is simple. It returns an error of 1 if the ac
 
 **Generations**: 10
 
-**Simplified Program**: (in1 in1 string_reverse string_contains)
+**Simplified Program**: `(in1 in1 string_reverse string_contains)`
 
 **Program Size**: 5
 
@@ -57,7 +57,7 @@ The error function we started with is simple. It returns an error of 1 if the ac
 
 **Generations**: 6
 
-**Simplified Program**: (exec_dup (string_reverse in1 string_contains))
+**Simplified Program**: `(exec_dup (string_reverse in1 string_contains))`
 
 **Program Size**: 6
 
@@ -67,7 +67,7 @@ The error function we started with is simple. It returns an error of 1 if the ac
 
 **Generations**: 20
 
-**Simplified Program**: (in1 string_reverse in1 string_eq)
+**Simplified Program**: `(in1 string_reverse in1 string_eq)`
 
 **Program Size**: 5
 
@@ -77,7 +77,7 @@ The error function we started with is simple. It returns an error of 1 if the ac
 
 **Generations**: 5
 
-**Simplified Program**: (in1 in1 string_reverse string_contains)
+**Simplified Program**: `(in1 in1 string_reverse string_contains)`
 
 **Program Size**: 5
 
@@ -109,7 +109,7 @@ Same as previous setup.
 
 **Generations**: 25
 
-**Simplified Program**: (in1 in1 string_reverse string_eq)
+**Simplified Program**: `(in1 in1 string_reverse string_eq)`
 
 **Program Size**: 5
 
@@ -119,7 +119,7 @@ Same as previous setup.
 
 **Generations**: 8
 
-**Simplified Program**: (in1 string_reverse in1 string_eq)
+**Simplified Program**: `(in1 string_reverse in1 string_eq)`
 
 **Program Size**: 5
 
@@ -129,7 +129,7 @@ Same as previous setup.
 
 **Generations**: 20
 
-**Simplified Program**: (in1 in1 string_reverse string_contains)
+**Simplified Program**: `(in1 in1 string_reverse string_contains)`
 
 **Program Size**: 5
 
@@ -139,7 +139,7 @@ Same as previous setup.
 
 **Generations**: 5
 
-**Simplified Program**: (in1 string_reverse in1 string_contains)
+**Simplified Program**: `(in1 string_reverse in1 string_contains)`
 
 **Program Size**: 5
 
@@ -149,7 +149,7 @@ Same as previous setup.
 
 **Generations**: 6
 
-**Simplified Program**: (in1 string_reverse in1 string_eq)
+**Simplified Program**: `(in1 string_reverse in1 string_eq)`
 
 **Program Size**: 5
 
@@ -268,7 +268,7 @@ The results were interesting in that all truly successful results used the funct
 
 **Generations**: 242
 
-**Simplified Program**: (exec_rot (exec_y string_concat) integer_yankdup (in1 string_parse_to_chars))
+**Simplified Program**: `(exec_rot (exec_y string_concat) integer_yankdup (in1 string_parse_to_chars))`
 
 **Program Size**: 9
 
@@ -276,7 +276,7 @@ The results were interesting in that all truly successful results used the funct
 
 **Generations**: 33
 
-**Simplified Program**: (in1 string_parse_to_chars exec_y string_concat)
+**Simplified Program**: `(in1 string_parse_to_chars exec_y string_concat)`
 
 **Program Size**: 5
 
