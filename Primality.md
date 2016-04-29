@@ -11,7 +11,7 @@ A good source for prime numbers: http://compoasso.free.fr/primelistweb/page/prim
 
 Another good source for RANDOM primes, or the 'nth' prime: https://primes.utm.edu/nthprime/index.php
 
-*********************************************************************
+****************************************************************************************************
 
 <a name="first"/>
 ## Initial Setup (1)
@@ -42,6 +42,8 @@ Constants: Random generator between 0 and 100
 ### Results (General):
 
 After the initial attempt, all of our ten runs "succeeded". However, we found that some solutions were not solutions at all and that our test cases were memorized rather. Other solutions only worked because Clojush only runs a certain number of instructions for each generated program before finishing, but the generated programs would fail if given time to finish. After inspecting all the programs that "succeeded" for the first setup, it turned out that none truly solved the problem. They either fail for numbers outside the test cases, failed if given enough time to run all instructions, fail due to going into infinite loops, or some combination of these.
+
+****************************************************************************************************
 
 <a name="second"/>
 ## More Test Cases Setup (100)
@@ -81,7 +83,7 @@ This time, we had 5 out of our ten runs tell us that they were "successful". Unf
 
 **Program Size**: 51
 
-
+****************************************************************************************************
 
 <a name="third"/>
 ## Even More Test Cases Setup (200)
@@ -108,6 +110,8 @@ Same as previous setup.
 Same as previous setup.
 
 ### Results (General):
+
+****************************************************************************************************
 
 <a name="fourth"/>
 ## Integer Return
