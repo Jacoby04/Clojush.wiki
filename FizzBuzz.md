@@ -7,6 +7,8 @@
 
 This problem typically involves going through an array of integers and printing the integers. However, we will only work with a single integer input to simplify the problem. If the integer is divisible by 3, print “Fizz” instead. If divisible by 5, print “Buzz” instead. If divisible by 3 and 5, print “FizzBuzz” instead. If not divisible by any of those, print "x" where x is the integer.
 
+*********************************************************************************************************
+
 <a name="first"/>
 ## Initial Setup (1)
 
@@ -157,7 +159,7 @@ Also included is a function that randomly generates integers between 0 and 99 in
 
 **Total Errors**: 5
 
-
+*********************************************************************************************************
 
 <a name="second"/>
 ## Basic Person Setup (2)
@@ -248,7 +250,7 @@ Same as the previous setup.
 
 **Total Errors**: 7
 
-
+*********************************************************************************************************
 
 <a name="third"/>
 ## Simple Setup (3)
@@ -339,7 +341,7 @@ Also included is a function that randomly generates integers between 0 and 99 in
 
 **Total Errors**: 5
 
-
+*********************************************************************************************************
 
 <a name="fourth"/>
 ## Final Thoughts:
