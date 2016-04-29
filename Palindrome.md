@@ -1,11 +1,12 @@
-# Palindrome Problem
+# Palindrome and Reverse String Problem
 
 [Initial Setup](#first) <br>
 [With Integer Setup](#second) <br>
 [With Character Setup](#third) <br>
 [With Character Setup (reverse)](#fourth) <br>
 [With Character Setup (eq/contains)](#fifth) <br>
-[Final Thoughts](#sixth)
+[Final Thoughts of Palindrome](#sixth) <br>
+[Reverse String](#seventh)
 
 This problem involves checking to see whether a string is a palindrome. We initially just allowed Clojush to use all its string functions to solve this problem, but this seems a little to easy with function such as string reverse and string contains. We are going to try exploring different parameters this time around. First, we'll look at adding in more stacks than it needs (such as integers). Second, we'll look into trying to solve this without the "easy" functions (likely using character operations).
 
@@ -237,3 +238,28 @@ Despite believing that this should be somewhat easier than reversing a string, C
 
 Perhaps more attempts/runs would eventually see Clojush generate a program initially that allows it to get out of the rut of getting stuck on single boolean resultant programs. Alternatively, this may suggest the need for a better error/fitness function. To counter this thought though, both FizzBuzz and Primality did fine with the same fitness function (just looking at boolean success/fail results). This implies that the learning curve that palindrome must overcome to start giving reasonable results and showing progress for the problem might just be too steep; that is, Palindrome has to do A LOT of work, relative to the other problems, just to start getting close to outputting a string again, much less the reversed string. As another thought, FizzBuzz seemed to do well, and it actually output a string, whereas Palindrome outputs a boolean. Perhaps the output itself has a bigger influence on Clojush's evolution than we knew of. As such, another next step should be trying to evolve a program that reverses a string and returns it rather than determining whether a string is a palindrome or not. Regardless, it seems challenging for Clojush to generate a program resembling a task sequence which turns a string into characters, reverses the characters, and then turns those back into a string. 
 
+<a name="seventh"/>
+# Reverse String
+
+We are giving this problem a spin by reducing palindrome to reverse string. Since we saw that `reverse_string` was needed to solve palindrome, we want to attempt to evolve reverse string rather than palindrome. 
+
+### Inputs (Test Cases):
+
+| Type | Data |
+|---|---|
+| Strings | "race car", "Not a palindrome.", "Potato", "google", "boulder", "abcd", "bB", "ca", "122", "password1234", "question?", ".ororo!", "How about we try a really long string?", "no.", "reboog a si kram", "apples", " clojush ", ".?!", "19!", "last", "racecar", "a", "be", "but", "cars", "Jacob", "Mark", "Maggie", "zttub", "dumd", "" |
+### Error Function:
+
+Same as previous setup.
+
+### Stacks Included:
+
+* integer
+* boolean
+* character
+* exec
+* string (without string_eq, string_contains)
+
+### Results:
+
+Despite believing that this should be somewhat easier than reversing a string, Clojush still had no luck in generating a solution for this program. Basically, the results were the same for the last two setups. That is, once Clojush found programs that got half the test cases right (by putting a boolean on the boolean stack), it couldn't find anything better and got stuck on those. This has happened for the past 3 setups now. It was pretty clear why this would happen for the third setup (where no string stack operations were included). However, we would've thought that with the ability to make progress toward the solution, other programs would've been generated for setups 4 and 5. 
