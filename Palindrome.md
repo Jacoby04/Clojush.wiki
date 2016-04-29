@@ -37,7 +37,7 @@ The error function we started with is simple. It returns an error of 1 if the ac
 
 **Generations**: 1
 
-**Simplified Program**: (in1 in1 string_reverse string_contains)
+**Simplified Program**: `(in1 in1 string_reverse string_contains)`
 
 **Program Size**: 5
 
@@ -292,7 +292,7 @@ The results were interesting in that all truly successful results used the funct
 
 **Generations**: 67
 
-**Simplified Program**: (in1 string_parse_to_chars exec_s () (exec_y string_concat) (exec_s integer_gt () in1 string_replace))
+**Simplified Program**: `(in1 string_parse_to_chars exec_s () (exec_y string_concat) (exec_s integer_gt () in1 string_replace))`
 
 **Program Size**: 14
 
@@ -300,7 +300,7 @@ The results were interesting in that all truly successful results used the funct
 
 **Generations**: 75
 
-**Simplified Program**: (in1 exec_s string_parse_to_chars exec_shove (exec_dup (string_concat string_concat string_concat string_concat string_concat string_concat string_concat string_concat string_concat) string_concat) exec_swap string_swap in1)
+**Simplified Program**: `(in1 exec_s string_parse_to_chars exec_shove (exec_dup (string_concat string_concat string_concat string_concat string_concat string_concat string_concat string_concat string_concat) string_concat) exec_swap string_swap in1)`
 
 **Program Size**: 21
 
