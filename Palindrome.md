@@ -294,7 +294,7 @@ The results were interesting in that all truly successful results used the funct
 
 **Generations**: 342
 
-**Simplified Program**: (integer_fromchar integer_gt in1 string_rest string_rest string_rest string_swap string_rest string_concat string_rest integer_fromboolean string_rest string_concat string_rest string_rest string_concat string_rest string_swap string_rest string_rest string_concat string_rest string_rest string_rest string_swap string_rest string_rest string_concat string_rest in1 string_parse_to_chars exec_do*count (exec_y (exec_y (exec_y string_concat))))
+**Simplified Program**: `(integer_fromchar integer_gt in1 string_rest string_rest string_rest string_swap string_rest string_concat string_rest integer_fromboolean string_rest string_concat string_rest string_rest string_concat string_rest string_swap string_rest string_rest string_concat string_rest string_rest string_rest string_swap string_rest string_rest string_concat string_rest in1 string_parse_to_chars exec_do*count (exec_y (exec_y (exec_y string_concat))))`
 
 **Program Size**: 40
 
@@ -366,3 +366,28 @@ Same as previous setup.
 
 ### Successful Results:
 
+Once again, we saw some "successful" programs be generated for the reverse problem. However, none of the solutions for the problem were ideal. One of the attempts used exec_s (likely replacing exec_y from before) and recursed infinitely. However, it gave the correct reversed string by the end of the generation it was cut off at. For large enough strings, it would not get done if steps cut it off though. The other attempts worked similarly to ones we saw before that used string_concat a large number of times. However, these do not work for large strings as there is a finite number of them. For the sake of continuity, we will post these results here.
+
+### Results (1 - "reverse_3_2.txt"):
+
+**Generations**: 135
+
+**Simplified Program**: `(in1 string_parse_to_chars in1 in1 string_replacefirst exec_s () string_concat (exec_s () string_concat))`
+
+**Program Size**: 13
+
+### Results (2 - "reverse_3_3.txt"):
+
+**Generations**: 50
+
+**Simplified Program**: `(in1 string_parse_to_chars exec_dup (string_concat string_concat string_concat) exec_dup (string_concat string_concat exec_dup (string_concat string_concat string_concat string_concat) string_concat string_concat string_concat string_concat) string_concat string_concat string_concat in1 string_dup string_rot)`
+
+**Program Size**: 28
+
+### Results (3 - "reverse_3_5.txt"):
+
+**Generations**: 89
+
+**Simplified Program**: `(in1 string_parse_to_chars string_concat exec_s integer_min () (string_concat string_concat string_concat string_concat string_concat string_concat string_concat string_concat string_concat string_concat string_concat string_concat string_concat string_concat) string_concat string_concat string_concat string_concat string_concat string_concat string_concat string_concat in1 in1 string_replace)`
+
+**Program Size**: 33
