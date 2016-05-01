@@ -333,7 +333,7 @@ Also included is a function that randomly generates integers between 0 and 99 in
 
 **Generations**: 1001 (Max)
 
-**Final Partially Simplified (Incorrect) Program**: `(exec_do*while (exec_do*while (string_split exec_do*while (integer_fromboolean integer_stackdepth in1 string_flush string_frominteger string_eq in1 integer_dup exec_yankdup) integer_lte "Buzz" exec_yankdup integer_add integer_mod integer_add boolean_dup integer_mod "Fizz" boolean_empty integer_eq "Buzz" boolean_frominteger string_concat exec_do*count (exec_dup (string_split) integer_gt boolean_not) in1 integer_sub exec_empty string_contains integer_yank "Buzz" integer_mod exec_do*range (integer_mod "Fizz" integer_fromboolean boolean_shove exec_do*count (string_shove)))))~
+**Final Partially Simplified (Incorrect) Program**: `(exec_do*while (exec_do*while (string_split exec_do*while (integer_fromboolean integer_stackdepth in1 string_flush string_frominteger string_eq in1 integer_dup exec_yankdup) integer_lte "Buzz" exec_yankdup integer_add integer_mod integer_add boolean_dup integer_mod "Fizz" boolean_empty integer_eq "Buzz" boolean_frominteger string_concat exec_do*count (exec_dup (string_split) integer_gt boolean_not) in1 integer_sub exec_empty string_contains integer_yank "Buzz" integer_mod exec_do*range (integer_mod "Fizz" integer_fromboolean boolean_shove exec_do*count (string_shove)))))`
 
 **Program Size**: 54
 
