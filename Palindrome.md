@@ -186,7 +186,7 @@ This setup ended up leading to 20 failed runs; none of the attempted programs ge
 *********************************************************************************************************
 
 <a name="fourth"/>
-## With Character Setup (reverse) (4)
+## With Character Setup (Without Reverse) (4)
 
 Continuing with making the problem of non-trivial, we figured out how to remove the function doing the most work (string_reverse) while keeping the rest of the useful/necessary string functions included. Thus, we are running this similar to our second setup, but with character included and the string_reverse function excluded. We hope that this will allow us to evolve a way of solving this problem that involves character operations. Realistically, we don't believe we'll see a solution for the amount of time and resources we have for running this.
 
@@ -213,7 +213,7 @@ The problem of evolving the process of reversing a string with character operati
 *********************************************************************************************************
 
 <a name="fifth"/>
-## With Character Setup (eq/contains) (5)
+## With Character Setup (Without Eq/Contains) (5)
 
 We are giving this problem one more whirl by just modifying stacks and functions used to make the problem more difficult. Like string_reverse making the problem trivial, string_eq/string_contains also make the problem far easier than it would be without. Instead of having Clojush evolve the string_reverse function, we will see if it can evolve some function to check strings for equality; we suspect this will need to happen with character operations. We would think this would be an easier, but still non-trivial, problem than reversing a string via character operations.
 
