@@ -3,8 +3,8 @@
 [Initial Setup](#first) <br>
 [With Integer Setup](#second) <br>
 [With Character Setup](#third) <br>
-[With Character Setup (reverse)](#fourth) <br>
-[With Character Setup (eq/contains)](#fifth) <br>
+[With Character Setup (w/o reverse)](#fourth) <br>
+[With Character Setup (w/o eq/contains)](#fifth) <br>
 [Final Thoughts of Palindrome](#sixth) <br>
 [Reverse String (w/o "")](#seventh) <br>
 [Reverse String (w/ "")](#eighth) <br>
