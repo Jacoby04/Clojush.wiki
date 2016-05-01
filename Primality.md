@@ -111,6 +111,8 @@ Same as previous setup.
 
 ### Results (General):
 
+Basically, this didn't get us any closer. First, the large number of test cases caused this to take an extraordinarily large amount of time to run. Unfortunately for us, because of this, our runs were cut short (we're working in a CS lab, so others must've restarted the computer). Regardless, we don't think these runs were going to yield successful programs. All the runs got to around 500+ generations. Either the attempts still had a large number of errors and weren't close (50+ of 200 wrong), or the attempts had around 10-20 errors. For the ones with few errors, the programs had structures resembling failed attempts from previous setups. That is, they used a lot of exec functions that would almost certainly cause the program to run indefinitely; additionally, after viewing how many generations they had been present in the best programs for, we conclude they likely would not have been evolved out before the end to yield successful programs. As next steps, if people wanted to keep trying more test cases, a faster machine devoid of other users that will shut it down would be good. Alternatively, we think that increasing the ratio of integer functions to exec functions might help get rid of the issue of having so many attempts rely on these.
+
 ****************************************************************************************************
 
 <a name="fourth"/>
