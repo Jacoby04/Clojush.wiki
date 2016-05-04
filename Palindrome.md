@@ -237,10 +237,15 @@ Same as previous setup.
 
 Despite believing that this should be somewhat easier than reversing a string, Clojush still had no luck in generating a solution for this program. Basically, the results were the same for the last two setups. That is, once Clojush found programs that got half the test cases right (by putting a boolean on the boolean stack), it couldn't find anything better and got stuck on those. This has happened for the past 3 setups now. It was pretty clear why this would happen for the third setup (where no string stack operations were included). However, we would've thought that with the ability to make progress toward the solution, other programs would've been generated for setups 4 and 5. 
 
+
+*********************************************************************************************************
+
 <a name="sixth"/>
 ## Final Thoughts of Vanilla Palindrome
 
 Perhaps more attempts/runs would eventually see Clojush generate a program initially that allows it to get out of the rut of getting stuck on single boolean resultant programs. Alternatively, this may suggest the need for a better error/fitness function. To counter this thought though, both FizzBuzz and Primality did fine with the same fitness function (just looking at boolean success/fail results). This implies that the learning curve that palindrome must overcome to start giving reasonable results and showing progress for the problem might just be too steep; that is, Palindrome has to do A LOT of work, relative to the other problems, just to start getting close to outputting a string again, much less the reversed string. As another thought, FizzBuzz seemed to do well, and it actually output a string, whereas Palindrome outputs a boolean. Perhaps the output itself has a bigger influence on Clojush's evolution than we knew of. As such, another next step should be trying to evolve a program that reverses a string and returns it rather than determining whether a string is a palindrome or not. Regardless, it seems challenging for Clojush to generate a program resembling a task sequence which turns a string into characters, reverses the characters, and then turns those back into a string. 
+
+Our professor, Nic McPhee, mentioned that it might be good to include a lot of test cases that were shorter to help mitigate the problem of the initially steep learning curve (ie - strings that are two characters long). If we had more time to run more setups of vanilla Palindrome, this would be our next modification (likely to the setup lacking string_reverse). The idea behind this is that, by only having to figure out how to swap two character around, Clojush could learn the long, difficult process of converting a string to characters, reversing it, and converting it back, with less steps. Then, it might be able to generalize to larger strings. Thus, we speculate that a setup with test cases mostly of length 2, and some of length 3, would have more luck than the previous attempts without the easy string functions.
 
 *********************************************************************************************************
 
