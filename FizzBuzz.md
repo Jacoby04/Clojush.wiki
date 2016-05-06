@@ -348,3 +348,7 @@ Also included is a function that randomly generates integers between 0 and 99 in
 
 Clojush successfully generated a program for all three of our setups. For the last setup, it even managed to generate a solution using less information than a person would have. Thus, we would say Clojush could pass this interview question (given enough tries!).
 
+
+
+********************************************************************
+Research/Project done by: Maggie Casale, Mark Lehet, Jacob Opdahl
