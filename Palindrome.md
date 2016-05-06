@@ -396,3 +396,8 @@ Once again, we saw some "successful" programs be generated for the reverse probl
 **Simplified Program**: `(in1 string_parse_to_chars string_concat exec_s integer_min () (string_concat string_concat string_concat string_concat string_concat string_concat string_concat string_concat string_concat string_concat string_concat string_concat string_concat string_concat) string_concat string_concat string_concat string_concat string_concat string_concat string_concat string_concat in1 in1 string_replace)`
 
 **Program Size**: 33
+
+
+
+********************************************************************
+Research/Project done by: Maggie Casale, Mark Lehet, Jacob Opdahl
